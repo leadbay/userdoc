@@ -12,11 +12,11 @@ Les imports sont réservés aux utilisateurs admin.
 
 ### Lors de l'onboarding
 
-La première fois que vous configurez Leadbay, vous êtes invité à uploader un CSV avec vos leads passés. Voir [Premiers pas](onboarding.md) pour le détail étape par étape.
+À l'inscription, vous pouvez joindre un fichier CSV ou Excel avec vos leads passés ; c'est optionnel. Voir [Premiers pas](onboarding.md) pour le détail étape par étape.
 
 ### Ajouter des données plus tard
 
-Depuis le menu latéral, allez dans **Data Sources** et cliquez sur **Add new data source**. Le processus est le même que lors de l'onboarding :
+Depuis le menu de gauche, ouvrez **Données** (admins uniquement). La page comporte trois sections : **Connecteurs**, **Sources de données** et **Champs personnalisés**. Dans **Sources de données**, cliquez sur **Ajouter une nouvelle source de données**. Contrairement à l'inscription, cet import vous permet de vérifier le mapping :
 
 1. **Uploadez votre CSV** — tout fichier avec des données d'entreprise (nom, localisation, statut, etc.)
 2. **Mappez les champs** — Leadbay détecte automatiquement les colonnes. Vérifiez ou corrigez le mapping.
@@ -32,9 +32,9 @@ Depuis le menu latéral, allez dans **Data Sources** et cliquez sur **Add new da
 
 Si vous voulez ajouter des coordonnées personnelles (téléphones, emails) pour des leads existants sans modifier leurs statuts : lors de l'import, ne mappez pas la colonne statut et laissez le statut par défaut vide. Vos données de contact seront ajoutées aux fiches leads sans impacter les statuts.
 
-### Champs personnalisés (Bêta)
+### Champs personnalisés
 
-Vous pouvez définir des champs personnalisés pour des données spécifiques à votre activité (ex. ligne de produits, type de contrat). Allez dans Data Sources et cliquez sur **Add new custom field**, puis mappez-le lors du prochain import.
+Vous pouvez définir des champs personnalisés pour des données spécifiques à votre activité (ex. ligne de produits, type de contrat). Dans la section **Champs personnalisés** de **Données**, cliquez sur **Ajouter un champ**, donnez-lui un nom et choisissez son type : Texte, Nombre, Montant, Date, Date et heure, ou ID externe. Mappez-le ensuite lors du prochain import.
 
 ---
 
@@ -63,9 +63,19 @@ Zapier automatise le flux de données entre Leadbay et des milliers d'applicatio
 4. Mappez les champs Leadbay vers les colonnes de votre CRM
 5. Cliquez sur **Publish**
 
+{% hint style="warning" %}
+Le déclencheur Leadbay se lance quand des leads sont exportés vers le connecteur Zapier. Le menu **Exporter** de l'application web se contente de télécharger des fichiers CSV : il ne lance donc pas ce déclencheur.
+{% endhint %}
+
 {% hint style="info" %}
 Vous n'avez besoin d'autoriser la connexion Leadbay-Zapier qu'une seule fois. Après quoi, tous vos Zaps peuvent l'utiliser.
 {% endhint %}
+
+---
+
+## Connecteurs
+
+La section **Connecteurs** de **Données** liste vos applications Zapier et SFTP connectées. Pour chacune, **Modifier le connecteur** permet de changer son nom, son **Mappage des statuts** et sa **Personne en charge**, et l'icône de suppression (**Retirer ce connecteur**) demande de confirmer avec **Déconnecter**. **Ajouter une nouvelle intégration** ajoute un connecteur.
 
 ---
 

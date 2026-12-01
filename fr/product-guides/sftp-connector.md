@@ -16,8 +16,8 @@ Utilisez le connecteur SFTP lorsque votre CRM ou système interne exporte les do
 
 ## Configurer une connexion
 
-1. Depuis le menu latéral, allez dans **Data Sources**
-2. Cliquez sur **Add new integration**
+1. Depuis le menu de gauche, ouvrez **Données**
+2. Dans la section **Connecteurs**, cliquez sur **Ajouter une nouvelle intégration**
 3. Sélectionnez **SFTP** dans la liste
 
 <figure><img src="../../.gitbook/assets/screenshot-sftp-connector.png" alt="Formulaire du connecteur SFTP"><figcaption><p>Le formulaire de connexion SFTP</p></figcaption></figure>
@@ -27,16 +27,16 @@ Remplissez le formulaire de connexion :
 | Champ | Description |
 |-------|-------------|
 | **Host** | Adresse du serveur SFTP (ex. `sftp.votreentreprise.com`) |
-| **Port** | Port du serveur (par défaut : `22`) |
+| **Port** | Port du serveur, généralement `22`. Le champ est vide au départ et obligatoire |
 | **Username** | Identifiant SFTP |
 | **Password** | Mot de passe SFTP |
 | **File Path** | Chemin complet vers le fichier CSV sur le serveur (ex. `/exports/leads.csv`) |
 
 ### Tester avant de connecter
 
-Cliquez sur **Test connection** pour vérifier que Leadbay peut atteindre le serveur et trouver le fichier. Une coche verte confirme que la connexion fonctionne.
+Cliquez sur **Tester la connexion** pour vérifier que Leadbay peut atteindre le serveur et trouver le fichier. Une coche verte confirme que la connexion fonctionne.
 
-Une fois le test réussi, cliquez sur **Connect** pour créer le connecteur. Leadbay lance immédiatement une première synchronisation.
+Une fois le test réussi, cliquez sur **Connecter** pour créer le connecteur. La création ne fait qu'enregistrer le connecteur : aucune synchronisation ne démarre à ce moment-là. Enregistrer les paramètres du connecteur (voir plus bas) lance une synchronisation.
 
 ---
 
@@ -44,7 +44,7 @@ Une fois le test réussi, cliquez sur **Connect** pour créer le connecteur. Lea
 
 - Leadbay vérifie le fichier SFTP périodiquement
 - Le fichier n'est ré-importé que si son contenu a changé (détection par somme de contrôle)
-- Chaque synchronisation analyse le CSV et importe les leads en utilisant vos mappings de champs et de statuts — les mêmes que pour un import CSV classique
+- Chaque synchronisation analyse le CSV et importe les leads en utilisant les mappings de champs et de statuts enregistrés sur le connecteur lui-même, et non ceux des imports CSV classiques. Depuis l'application web, vous pouvez modifier le **Mappage des statuts** et la **Personne en charge** du connecteur
 
 {% hint style="info" %}
 Votre fichier CSV doit suivre le même format qu'un import CSV Leadbay classique — au minimum une colonne avec le nom d'entreprise. Voir [Sources de données](data-sources.md) pour les colonnes acceptées et le détail du mapping.
@@ -54,4 +54,4 @@ Votre fichier CSV doit suivre le même format qu'un import CSV Leadbay classique
 
 ## Modifier ou supprimer un connecteur
 
-Pour mettre à jour les paramètres de connexion, ouvrez le connecteur depuis votre liste d'intégrations et modifiez les champs. Pour le supprimer, supprimez le connecteur depuis le même écran.
+Cliquez sur **Modifier le connecteur** (icône crayon) dans la liste **Connecteurs** pour changer le nom, le **Mappage des statuts** et la **Personne en charge** du connecteur. L'hôte, le port, l'identifiant, le mot de passe et le chemin du fichier ne peuvent plus être modifiés après la création. Pour supprimer le connecteur, cliquez sur l'icône de suppression, puis sur **Déconnecter**.

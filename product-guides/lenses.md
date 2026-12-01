@@ -2,13 +2,13 @@
 
 Lenses are saved filter configurations that define which leads you see. Each lens targets a specific market segment — by sector, location, company size, or keywords.
 
-Lenses also power AI recommendations: the system learns from your likes and wins within each lens to suggest increasingly relevant leads.
+Lenses also power AI recommendations: the system learns from your likes and wins to suggest increasingly relevant leads.
 
 ---
 
 ## Choosing a Lens
 
-The lens selector appears at the top of the page. Pick a lens from the dropdown to instantly load its filters and recommendations.
+The **Lenses** selector appears at the top of the side panel next to the Discover table. It is hidden in My leads and Campaign, and while a lead profile is open. Pick a lens from the dropdown to instantly load its filters and recommendations. A red warning icon marks a lens whose filters are too restrictive.
 
 <figure><img src="../.gitbook/assets/screenshot-lenses.png" alt=""><figcaption><p>Lens selector</p></figcaption></figure>
 
@@ -25,7 +25,7 @@ There are two types of lenses:
 | **Organization lenses** | Shared with all team members | Admins |
 | **Private lenses** | Only visible to you | You |
 
-One organization lens is marked as **Current** (the default lens for the team). You can promote a private lens to an organization lens if you want your team to share it.
+The lens you are using is marked **Current**. An admin can make a private lens public, turning it into an organization lens, if the team should share it.
 
 ---
 
@@ -36,14 +36,14 @@ Click the lens settings icon (gear) to open the lens management panel.
 From here you can:
 
 - **Create a new lens**: type a name and click +
-- **Edit** a lens (pencil icon): rename it
-- **Delete** a lens (trash icon)
-- **Promote** a private lens to organization (arrow up icon)
-- **Set as current** organization lens (arrow down icon)
+- **Edit** a lens (pencil icon): rename it, and turn **Product Specific Lens** and **Headquarters only** on or off
+- **Delete** a lens (trash icon); you cannot delete the lens you are using
+- **Make this lens public** (arrow up icon, admins only): share a private lens with the organization
+- **Make this lens private** (arrow down icon, admins only): turn an organization lens back into a private one
 
 ### Draft Lenses
 
-If the current lens is **read-only** (e.g., the default organization lens when you're not an admin), you can click **Create draft lens** to make an editable copy. Adjust filters in your draft, then optionally promote it.
+If the current lens is **read-only** (e.g., the default organization lens when you're not an admin), you can click **Create draft lens** to make an editable copy. Adjust filters in your draft; an admin can then make it public.
 
 ---
 
@@ -75,14 +75,16 @@ Filters define which leads match a lens. Anything Leadbay knows about a company 
 
 ## How Lenses Affect AI Recommendations
 
-Each lens builds its own AI model. The system learns from:
+The system learns from:
 
-- Leads you **liked** within this lens
-- Leads marked as **won** within this lens
+- Leads you **liked**
+- Leads marked as **won**
 - Your **qualification question** answers
 
-The result is a relevance **score (0–99)** for each lead, specific to the active lens. Switch lenses and scores change because the AI model is different.
+By default, a lens learns from your whole organization's leads. Turn on **Product Specific Lens** (pencil icon) to make a lens learn only from the past won and lost leads associated with its product.
+
+The result is a relevance **score (0–99)** for each lead, ranked among the leads of the active lens. Switch lenses and scores change because each lens ranks a different set of leads.
 
 {% hint style="info" %}
-If you sell multiple products to different markets, create one lens per product/segment. This gives each segment its own AI model and recommendations.
+If you sell multiple products to different markets, create one lens per product/segment and turn on **Product Specific Lens** for each. This gives each segment its own AI model and recommendations.
 {% endhint %}

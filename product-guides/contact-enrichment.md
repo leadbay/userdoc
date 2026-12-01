@@ -18,11 +18,11 @@ Tested across various industries and company types.
 
 ### 2. Enrich a suggested contact
 
-1. Open a lead profile and go to the **Contacts** tab,
+1. Open a lead profile and go to the **Contacts to enrich** section,
 
 <figure><img src="../.gitbook/assets/Capture d’écran 2025-08-20 à 10.56.03.png" alt="" width="366"><figcaption></figcaption></figure>
 
-2. Click **Enrich** on any suggested contact,
+2. Click **Enrich** on any suggested contact, then choose what to find: **Email**, **Phone** or **Both**,
 
 <figure><img src="../.gitbook/assets/Capture d’écran 2025-08-20 à 10.57.03.png" alt="" width="375"><figcaption></figcaption></figure>
 
@@ -38,8 +38,8 @@ If your target is **Head of Sales**, Leadbay will find and suggest:
 * People **close to this role** (e.g., Sales Directors, Commercial Managers)
 * Within companies you're tracking
 
-These suggestions appear under **"To be enriched contacts"**.\
-Once enriched, they move to **"Enriched / added contacts"** with their email, phone, and LinkedIn profile.
+These suggestions appear under **"Contacts to enrich"**.\
+Once enriched, they move to **"My contacts"** with their email, phone, and LinkedIn profile.
 
 <figure><img src="../.gitbook/assets/Screenshot 2025-04-09 at 18.57.48.png" alt="" width="375"><figcaption></figcaption></figure>
 
@@ -47,26 +47,24 @@ Once enriched, they move to **"Enriched / added contacts"** with their email, ph
 
 <figure><img src="../.gitbook/assets/Screenshot 2025-04-09 at 19.01.16.png" alt="" width="375"><figcaption></figcaption></figure>
 
-Two options:
-
-1. **Manual entry**: enter name and surname via **Add contact**, then click **Enrich**
-2. **LinkedIn**: paste the LinkedIn URL in **Add contact**, then click **Enrich**
+Click **Add a contact** in **My contacts**, enter the contact's first and last name, then click **Enrich**. You can also paste their LinkedIn URL, but a LinkedIn URL alone is not enough: enrichment needs a first and last name.
 
 ### 4. Bulk Enrichment
 
 You can enrich contacts for multiple leads at once:
 
-1. Select leads using checkboxes in any tab (Discover, Monitor, or Activate)
-2. Click **Enrichment** in the toolbar
+1. Select leads using checkboxes in any tab (Discover, My leads, or Campaign)
+2. Click **Enrich** in the toolbar
 3. Choose the **job titles** you want to target
-4. Launch the bulk enrichment
+4. Choose the **Contact method to search**: **Email** (1 token) and/or **Phone** (10 tokens). You can also tick **Skip contacts with previously failed enrichments**
+5. Launch the bulk enrichment
 
 You'll receive a **notification** (bell icon, top-right) when enrichments complete.
 
 ### 5. How much does it cost?
 
-* **Email**: 1 token (€0.06 per match)
-* **Phone number**: 10 tokens (€0.60 per match)
+* **Email**: 1 token (€0.06 per match in France, $0.07 in the US)
+* **Phone number**: 10 tokens (€0.60 per match in France, $0.70 in the US)
 
 **Examples:**
 
@@ -75,7 +73,7 @@ You'll receive a **notification** (bell icon, top-right) when enrichments comple
 
 ### 6. Subscription & Enrichment Tokens
 
-Manage billing and enrichment tokens from the **Subscription** tab in the side menu.
+Manage billing and enrichment tokens from **Subscription** in the left menu.
 
 <figure><img src="../.gitbook/assets/screenshot-subscription.png" alt=""><figcaption><p>Subscription & enrichment tokens</p></figcaption></figure>
 
@@ -85,6 +83,8 @@ Manage billing and enrichment tokens from the **Subscription** tab in the side m
 * Click **"Manage my subscription"** to update your payment method or subscription
 
 #### Enrichment Tokens
+
+On the current plans, **Subscription** shows **Personal quotas**, **Company quotas** and **Top-up**, and enrichments are counted as **Enriched emails** and **Enriched phone numbers**. The **Enrichment tokens** section below appears only on Legacy plans:
 
 * You have a monthly pack of enrichment tokens (default varies by plan)
 * The progress bar shows how many tokens you've used
