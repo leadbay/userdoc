@@ -24,7 +24,7 @@ Définissez un cap clair pour le trimestre :
 * Combien d'actions de prospection (messages, relances, likes, emails) sont attendues par commercial ?
 
 💡 _Astuce Leadbay :_\
-Dans le **Dashboard Manager**, suivez deux indicateurs clés :
+Dans le **Dashboard**, suivez deux indicateurs clés :
 
 * La progression du nombre de leads likés
 * Le total des actions de prospection réalisées
@@ -45,7 +45,7 @@ Ouvrez-le systématiquement au début de chaque réunion pour :
 * Célébrer les progrès visibles
 
 💡 _Astuce Leadbay :_\
-Utilisez l'indicateur **« Prospecting Actions »** pour mettre en valeur les initiatives.\
+Utilisez l'indicateur **« Actions de prospection »** pour mettre en valeur les initiatives.\
 L'objectif n'est pas de micro-manager — c'est de **célébrer la régularité et les bonnes habitudes.**
 
 **Objectif :** Faire de Leadbay un rituel d'équipe — comme votre CRM ou votre revue de forecast.
@@ -61,7 +61,7 @@ Un ratio sain ?\
 ➡️ Pour chaque lead liké, il devrait y avoir **au moins une action de prospection :** contact enrichi, note ajoutée, rendez-vous planifié, etc.
 
 💡 _Astuce Leadbay :_\
-L'onglet **« Activate »** aide votre équipe à transformer les likes en actions.\
+L'onglet **« Campagne »** aide votre équipe à transformer les likes en actions : ajoutez les leads likés à une campagne, puis enregistrez une action de prospection et une note pour chaque contact.\
 En tant que manager, vous pouvez suivre cet équilibre directement dans votre tableau de bord — et c'est souvent là que la performance se joue.
 
 **Objectif :** Équilibrer _push & pull_ — construire la proximité avant la conversion.

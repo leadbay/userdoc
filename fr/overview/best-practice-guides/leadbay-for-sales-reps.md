@@ -31,12 +31,12 @@ Importez le fichier le plus complet possible (clients, prospects, affaires perdu
 
 ***
 
-#### 2️⃣ Configurez votre AI Assistant
+#### 2️⃣ Configurez votre Profil caractéristique
 
 Présentez-vous comme à un nouveau collègue : qui vous êtes, ce que vous vendez, votre ICP, votre territoire, vos deals types et vos signaux clés (forts ou faibles).\
-Ajoutez vos questions de qualification pour que l'IA détecte automatiquement les bons signaux.
+Dans **Profil caractéristique**, remplissez le **Contexte de l'entreprise** et le **Profil de l'acheteur idéal**, puis ajoutez vos mots-clés à associer aux profils de leads et vos **Questions de qualification** pour que l'IA détecte automatiquement les bons signaux.
 
-💡 **Astuce Leadbay :** plus vous êtes clair sur vos attentes, plus votre IA peut travailler pour vous.
+💡 **Astuce Leadbay :** plus vous êtes clair sur vos attentes, plus votre IA peut travailler pour vous. Seuls les admins peuvent ouvrir le **Profil caractéristique** : si vous n'êtes pas admin, transmettez ces éléments à votre admin.
 
 ***
 
@@ -83,16 +83,16 @@ Chaque like doit déclencher un suivi concret : enrichir un contact clé, faire 
 
 ***
 
-#### 7️⃣ Travaillez depuis l'onglet **« Activate »**
+#### 7️⃣ Travaillez depuis l'onglet **« Campagne »**
 
 C'est votre terrain de jeu :
 
-* ouvrez la fiche d'un lead
-* demandez à l'IA de vous aider à le qualifier
-* lancez une recherche web (Requalify)
-* préparez votre premier message ou votre appel
+* sélectionnez des leads dans **Discover** ou **Mes leads**, cliquez sur **Campagne**, puis sur **Nouvelle campagne** ou **Ajouter à une campagne existante**
+* ouvrez la fiche d'un lead et lisez les réponses de l'IA à vos questions de qualification
+* lancez une recherche web (Requalifier)
+* pour chaque contact, enregistrez une action de prospection et ajoutez une note
 
-💡 **Astuce Leadbay :** le chat IA vous aide à passer de la « découverte » au « contact » avec des insights très contextuels.
+💡 **Astuce Leadbay :** pour préparer votre premier message ou votre appel, demandez à Claude ou ChatGPT via [Leadbay MCP](../../leadbay-mcp/what-is-leadbay-mcp.md) : il s'appuie sur le contexte du lead pour vous faire passer de la « découverte » au « contact ».
 
 ***
 

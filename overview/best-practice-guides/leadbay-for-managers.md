@@ -26,7 +26,7 @@ Set a clear course for the quarter:
 * How many prospecting actions (messages, follow-ups, likes, emails) are expected per rep?
 
 💡 _Leadbay Tip:_\
-In the **Manager Dashboard**, track two key indicators:
+In the **Dashboard**, track two key indicators:
 
 * Progress on the number of leads liked
 * Total prospecting actions completed
@@ -63,7 +63,7 @@ A healthy ratio?\
 ➡️ For every lead liked, there should be **at least one prospecting action:** enriched contact, note added, meeting scheduled, etc.
 
 💡 _Leadbay Tip:_\
-The **“Activate”** tab helps your team turn likes into actions.\
+The **“Campaign”** tab helps your team turn likes into actions: add liked leads to a campaign, then log a prospecting action and a note for each contact.\
 As a manager, you can monitor this balance directly in your dashboard — and that’s often where performance is made or lost.
 
 **Goal:** Balance _push & pull_ — build proximity before conversion.
