@@ -32,12 +32,12 @@ Import the most complete file possible (clients, prospects, lost accounts…) �
 
 ***
 
-#### 2️⃣ Set up your AI Assistant
+#### 2️⃣ Set up your Taste profile
 
 Introduce yourself like you would to a new colleague: who you are, what you sell, your ICP, your territory, your typical deals, and your key signals (strong or weak).\
-Add your qualification questions so the AI can automatically detect the right signals.
+In **Taste profile**, fill in the **Company context** and the **Ideal buyer profile**, then add your **Tags to match in lead profiles** and your **Qualification questions** so the AI can automatically detect the right signals.
 
-💡 **Leadbay tip:** the clearer you are about what you expect, the more your AI can work for you.
+💡 **Leadbay tip:** the clearer you are about what you expect, the more your AI can work for you. Only admins can open **Taste profile**: if you are not one, send these elements to your admin.
 
 ***
 
@@ -84,16 +84,16 @@ Each like should trigger a concrete follow-up: enriching a key contact, doing re
 
 ***
 
-#### 7️⃣ Work from the **“Activate”** tab
+#### 7️⃣ Work from the **“Campaign”** tab
 
 This is your playground:
 
-* open a lead’s profile
-* ask the AI to help you qualify it
+* select leads in **Discover** or **My leads**, click **Campaign**, then **New campaign** or **Add to existing campaign**
+* open a lead’s profile and read the AI’s answers to your qualification questions
 * launch a web search (Requalify)
-* draft your first message or prep your call
+* for each contact, log a prospecting action and add a note
 
-💡 **Leadbay tip:** the chat AI helps you move seamlessly from “discovery” to “contact” with highly contextual insights.
+💡 **Leadbay tip:** to draft your first message or prep your call, ask Claude or ChatGPT through [Leadbay MCP](../../leadbay-mcp/what-is-leadbay-mcp.md): it works from the lead’s context to move you from “discovery” to “contact”.
 
 ***
 
