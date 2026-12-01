@@ -1,0 +1,55 @@
+name: Docs
+
+# Every pull request must build. Every merge to main publishes
+# docs.leadbay.app on Ploy and checks that every old address still answers.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: docs-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version-file: .bun-version
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: bun install --frozen-lockfile
+      - run: bun run verify
+
+  publish:
+    needs: build
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    env:
+      PLOY_API_TOKEN: ${{ secrets.PLOY_API_TOKEN }}
+      PLOY_NO_UPDATE_CHECK: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install the Ploy CLI
+        run: |
+          curl -fsSL https://ploy.ai/install.sh | PLOY_NO_ANALYTICS=1 sh
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - name: Check the Ploy token
+        run: |
+          ploy whoami | tee whoami.txt
+          days=$(grep -oiE '[0-9]+ days?' whoami.txt | head -1 | grep -oE '[0-9]+' || true)
+          if [ -n "$days" ] && [ "$days" -lt 30 ]; then
+            echo "::warning::The PLOY_API_TOKEN secret expires in $days days. Create a new token in Ploy (Leadbay workspace, Settings, Developer, API tokens) and replace the secret."
+          fi
+      - run: scripts/deploy-ploy.sh production
+      - name: Every old address still answers
+        run: node scripts/check-urls.mjs https://docs.leadbay.app
