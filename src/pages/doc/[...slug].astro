@@ -1,0 +1,75 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import "../../styles/docs.css";
+import { DocPage } from "@/components/pages/doc/page";
+import { DocSearch } from "@/components/pages/doc/search";
+import {
+  ALL_PAGES,
+  SPACES,
+  counterpart,
+  renderPage,
+  type Page,
+} from "@/lib/docs/content";
+import {
+  REPO_URL,
+  navLinks,
+  neighbours,
+  otherLanguage,
+  searchIndexUrl,
+  slugOf,
+} from "@/lib/docs/routes";
+
+export const prerender = true;
+
+export function getStaticPaths() {
+  return ALL_PAGES.map((page) => ({
+    params: { slug: slugOf(page.url) },
+    props: { page },
+  }));
+}
+
+const { page } = Astro.props as { page: Page };
+const { html, headings } = renderPage(page);
+const { prev, next } = neighbours(page);
+const other = counterpart(page);
+const title = page.localFile === "README.md" ? "Leadbay Docs" : page.title;
+---
+
+<Layout
+  title={title}
+  description={page.description}
+  type="article"
+  lang={page.lang}
+>
+  <Fragment slot="head">
+    <link
+      rel="alternate"
+      hreflang={page.lang}
+      href={new URL(page.url, Astro.site ?? Astro.url).href}
+    />
+    <link
+      rel="alternate"
+      hreflang={other.lang}
+      href={new URL(other.url, Astro.site ?? Astro.url).href}
+    />
+  </Fragment>
+  <DocPage
+    lang={page.lang}
+    url={page.url}
+    html={html}
+    headings={headings}
+    nav={navLinks(page.lang)}
+    homeUrl={SPACES[page.lang].prefix}
+    otherLanguage={otherLanguage(page)}
+    prev={prev}
+    next={next}
+    editUrl={`${REPO_URL}/edit/main/${page.file}`}
+  >
+    <DocSearch
+      slot="search"
+      lang={page.lang}
+      indexUrl={searchIndexUrl(page.lang)}
+      client:idle
+    />
+  </DocPage>
+</Layout>

@@ -1,0 +1,1155 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  /* Color bindings (auto-generated from THEME_COLOR_KEYS) */
+  --color-ploy-neutral-primary: var(--ploy-neutral-primary);
+  --color-ploy-neutral-secondary: var(--ploy-neutral-secondary);
+  --color-ploy-neutral-inverse: var(--ploy-neutral-inverse);
+  --color-ploy-neutral-light: var(--ploy-neutral-light);
+  --color-ploy-neutral-dark: var(--ploy-neutral-dark);
+  --color-ploy-neutral-primary-s0: var(--ploy-neutral-primary-s0);
+  --color-ploy-neutral-primary-s1: var(--ploy-neutral-primary-s1);
+  --color-ploy-neutral-primary-s2: var(--ploy-neutral-primary-s2);
+  --color-ploy-neutral-primary-s3: var(--ploy-neutral-primary-s3);
+  --color-ploy-neutral-primary-s4: var(--ploy-neutral-primary-s4);
+  --color-ploy-neutral-primary-s5: var(--ploy-neutral-primary-s5);
+  --color-ploy-neutral-inverse-s0: var(--ploy-neutral-inverse-s0);
+  --color-ploy-neutral-inverse-s1: var(--ploy-neutral-inverse-s1);
+  --color-ploy-neutral-inverse-s2: var(--ploy-neutral-inverse-s2);
+  --color-ploy-neutral-inverse-s3: var(--ploy-neutral-inverse-s3);
+  --color-ploy-neutral-inverse-s4: var(--ploy-neutral-inverse-s4);
+  --color-ploy-neutral-inverse-s5: var(--ploy-neutral-inverse-s5);
+  --color-ploy-accent-primary: var(--ploy-accent-primary);
+  --color-leadbay-orange: var(--leadbay-orange);
+  --color-ploy-accent-secondary: var(--ploy-accent-secondary);
+  --color-ploy-accent-tertiary: var(--ploy-accent-tertiary);
+  --color-ploy-text-primary: var(--ploy-text-primary);
+  --color-ploy-text-secondary: var(--ploy-text-secondary);
+  --color-ploy-text-inverse: var(--ploy-text-inverse);
+  --color-ploy-text-inverse-secondary: var(--ploy-text-inverse-secondary);
+  --color-ploy-text-on-accent-primary: var(--ploy-text-on-accent-primary);
+  --color-ploy-text-on-accent-secondary: var(--ploy-text-on-accent-secondary);
+  --color-ploy-text-on-accent-tertiary: var(--ploy-text-on-accent-tertiary);
+  --color-ploy-button-primary-background: var(--ploy-button-primary-background);
+  --color-ploy-button-primary-text: var(--ploy-button-primary-text);
+  --color-ploy-button-primary-border: var(--ploy-button-primary-border);
+  --color-ploy-button-secondary-background: var(
+    --ploy-button-secondary-background
+  );
+  --color-ploy-button-secondary-text: var(--ploy-button-secondary-text);
+  --color-ploy-button-secondary-border: var(--ploy-button-secondary-border);
+  --color-ploy-background-primary: var(--ploy-background-primary);
+  --color-ploy-background-secondary: var(--ploy-background-secondary);
+  --color-ploy-background-accent-primary: var(--ploy-background-accent-primary);
+  --color-ploy-background-accent-secondary: var(
+    --ploy-background-accent-secondary
+  );
+  --color-ploy-background-accent-tertiary: var(
+    --ploy-background-accent-tertiary
+  );
+  --color-ploy-background-inverse: var(--ploy-background-inverse);
+  --color-ploy-border-primary: var(--ploy-border-primary);
+  --color-ploy-border-inverse: var(--ploy-border-inverse);
+  --color-ploy-input-background: var(--ploy-input-background);
+  --color-ploy-input-border: var(--ploy-input-border);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Color scale bindings (primary-50 to primary-950, etc.) */
+  --color-ploy-neutral-primary-50: var(--ploy-neutral-primary-50);
+  --color-ploy-neutral-primary-100: var(--ploy-neutral-primary-100);
+  --color-ploy-neutral-primary-200: var(--ploy-neutral-primary-200);
+  --color-ploy-neutral-primary-300: var(--ploy-neutral-primary-300);
+  --color-ploy-neutral-primary-400: var(--ploy-neutral-primary-400);
+  --color-ploy-neutral-primary-500: var(--ploy-neutral-primary-500);
+  --color-ploy-neutral-primary-600: var(--ploy-neutral-primary-600);
+  --color-ploy-neutral-primary-700: var(--ploy-neutral-primary-700);
+  --color-ploy-neutral-primary-800: var(--ploy-neutral-primary-800);
+  --color-ploy-neutral-primary-900: var(--ploy-neutral-primary-900);
+  --color-ploy-neutral-primary-950: var(--ploy-neutral-primary-950);
+  --color-ploy-neutral-inverse-50: var(--ploy-neutral-inverse-50);
+  --color-ploy-neutral-inverse-100: var(--ploy-neutral-inverse-100);
+  --color-ploy-neutral-inverse-200: var(--ploy-neutral-inverse-200);
+  --color-ploy-neutral-inverse-300: var(--ploy-neutral-inverse-300);
+  --color-ploy-neutral-inverse-400: var(--ploy-neutral-inverse-400);
+  --color-ploy-neutral-inverse-500: var(--ploy-neutral-inverse-500);
+  --color-ploy-neutral-inverse-600: var(--ploy-neutral-inverse-600);
+  --color-ploy-neutral-inverse-700: var(--ploy-neutral-inverse-700);
+  --color-ploy-neutral-inverse-800: var(--ploy-neutral-inverse-800);
+  --color-ploy-neutral-inverse-900: var(--ploy-neutral-inverse-900);
+  --color-ploy-neutral-inverse-950: var(--ploy-neutral-inverse-950);
+  --color-ploy-accent-primary-50: var(--ploy-accent-primary-50);
+  --color-ploy-accent-primary-100: var(--ploy-accent-primary-100);
+  --color-ploy-accent-primary-200: var(--ploy-accent-primary-200);
+  --color-ploy-accent-primary-300: var(--ploy-accent-primary-300);
+  --color-ploy-accent-primary-400: var(--ploy-accent-primary-400);
+  --color-ploy-accent-primary-500: var(--ploy-accent-primary-500);
+  --color-ploy-accent-primary-600: var(--ploy-accent-primary-600);
+  --color-ploy-accent-primary-700: var(--ploy-accent-primary-700);
+  --color-ploy-accent-primary-800: var(--ploy-accent-primary-800);
+  --color-ploy-accent-primary-900: var(--ploy-accent-primary-900);
+  --color-ploy-accent-primary-950: var(--ploy-accent-primary-950);
+  --color-ploy-accent-secondary-50: var(--ploy-accent-secondary-50);
+  --color-ploy-accent-secondary-100: var(--ploy-accent-secondary-100);
+  --color-ploy-accent-secondary-200: var(--ploy-accent-secondary-200);
+  --color-ploy-accent-secondary-300: var(--ploy-accent-secondary-300);
+  --color-ploy-accent-secondary-400: var(--ploy-accent-secondary-400);
+  --color-ploy-accent-secondary-500: var(--ploy-accent-secondary-500);
+  --color-ploy-accent-secondary-600: var(--ploy-accent-secondary-600);
+  --color-ploy-accent-secondary-700: var(--ploy-accent-secondary-700);
+  --color-ploy-accent-secondary-800: var(--ploy-accent-secondary-800);
+  --color-ploy-accent-secondary-900: var(--ploy-accent-secondary-900);
+  --color-ploy-accent-secondary-950: var(--ploy-accent-secondary-950);
+
+  /* Fonts */
+  --font-sans: var(--font-body);
+  --font-heading: var(--font-heading);
+  --font-mono: var(--font-mono);
+  --font-eyebrow: var(--font-eyebrow, var(--font-body));
+  --font-button: var(--font-button, var(--font-body));
+
+  /* Typography weight bindings */
+  --font-heading-weight: var(--font-heading-weight, 700);
+  --font-body-weight: var(--font-body-weight, 400);
+
+  /* Font size scale (maps --font-size-* vars to Tailwind text-* utilities) */
+  --text-xs: var(--font-size-xs, 0.75rem);
+  --text-sm: var(--font-size-sm, 0.875rem);
+  --text-base: var(--font-size-base, 1rem);
+  --text-lg: var(--font-size-lg, 1.125rem);
+  --text-xl: var(--font-size-xl, 1.25rem);
+  --text-2xl: var(--font-size-2xl, 1.5rem);
+  --text-3xl: var(--font-size-3xl, 1.875rem);
+  --text-4xl: var(--font-size-4xl, 2.25rem);
+  --text-5xl: var(--font-size-5xl, 3rem);
+  --text-6xl: var(--font-size-6xl, 3.75rem);
+  --text-7xl: var(--font-size-7xl, 4.5rem);
+  --text-8xl: var(--font-size-8xl, 6rem);
+  --text-9xl: var(--font-size-9xl, 8rem);
+
+  /* Radius tokens */
+  --radius-button: var(--radius);
+  --radius-card: var(--radius);
+  --radius-input: var(--radius);
+}
+
+:root {
+  --radius: 8px;
+  --ploy-shadow-color: var(--ploy-border-primary);
+  --border-width: 1px;
+  --border-style: solid;
+  --ploy-neutral-primary: oklch(1 0 0);
+  --ploy-neutral-secondary: oklch(0.958 0 0);
+  --ploy-neutral-inverse: oklch(0.168 0 0);
+  --ploy-neutral-light: oklch(1 0 0);
+  --ploy-neutral-dark: oklch(0.168 0 0);
+  --ploy-neutral-primary-s0: white;
+  --ploy-neutral-primary-s1: var(--ploy-neutral-primary);
+  --ploy-neutral-primary-s2: var(--ploy-neutral-secondary);
+  --ploy-neutral-primary-s3: color-mix(
+    in oklch,
+    var(--ploy-neutral-primary) 95%,
+    var(--ploy-neutral-inverse)
+  );
+  --ploy-neutral-primary-s4: color-mix(
+    in oklch,
+    var(--ploy-neutral-primary) 88%,
+    var(--ploy-neutral-inverse)
+  );
+  --ploy-neutral-primary-s5: color-mix(
+    in oklch,
+    var(--ploy-neutral-primary) 76%,
+    var(--ploy-neutral-inverse)
+  );
+  --ploy-neutral-inverse-s0: color-mix(
+    in oklch,
+    var(--ploy-neutral-inverse) 88%,
+    black
+  );
+  --ploy-neutral-inverse-s1: var(--ploy-neutral-inverse);
+  --ploy-neutral-inverse-s2: color-mix(
+    in oklch,
+    var(--ploy-neutral-inverse) 84%,
+    var(--ploy-neutral-primary)
+  );
+  --ploy-neutral-inverse-s3: color-mix(
+    in oklch,
+    var(--ploy-neutral-inverse) 66%,
+    var(--ploy-neutral-primary)
+  );
+  --ploy-neutral-inverse-s4: color-mix(
+    in oklch,
+    var(--ploy-neutral-inverse) 48%,
+    var(--ploy-neutral-primary)
+  );
+  --ploy-neutral-inverse-s5: color-mix(
+    in oklch,
+    var(--ploy-neutral-inverse) 30%,
+    var(--ploy-neutral-primary)
+  );
+  --ploy-accent-primary: oklch(0.168 0 0);
+  --leadbay-orange: oklch(0.694 0.197 41.32);
+  --ploy-accent-secondary: oklch(1 0 0);
+  --ploy-accent-tertiary: oklch(1 0 0);
+  --ploy-text-primary: var(--ploy-neutral-inverse);
+  --ploy-text-secondary: var(--ploy-neutral-inverse-600);
+  --ploy-text-inverse: var(--ploy-neutral-primary);
+  --ploy-text-inverse-secondary: color-mix(
+    in srgb,
+    var(--ploy-neutral-primary) 60%,
+    transparent
+  );
+  --ploy-text-on-accent-primary: oklch(0.958 0 0);
+  --ploy-text-on-accent-secondary: oklch(0.168 0 0);
+  --ploy-text-on-accent-tertiary: oklch(0.168 0 0);
+  --ploy-button-primary-background: var(--ploy-background-inverse);
+  --ploy-button-primary-text: var(--ploy-neutral-primary-s0);
+  --ploy-button-primary-border: var(--ploy-text-primary);
+  --ploy-button-secondary-background: var(--ploy-neutral-primary-s0);
+  --ploy-button-secondary-text: var(--ploy-background-inverse);
+  --ploy-button-secondary-border: var(--ploy-text-primary);
+  --ploy-background-primary: var(--ploy-neutral-primary-s1);
+  --ploy-background-secondary: var(--ploy-neutral-secondary);
+  --ploy-background-accent-primary: var(--ploy-accent-primary);
+  --ploy-background-accent-secondary: var(--ploy-accent-secondary);
+  --ploy-background-accent-tertiary: var(--ploy-accent-tertiary);
+  --ploy-background-inverse: var(--ploy-neutral-inverse-s1);
+  --ploy-border-primary: var(--ploy-neutral-primary-s5);
+  --ploy-border-inverse: color-mix(
+    in srgb,
+    var(--ploy-neutral-inverse-s0) 20%,
+    transparent
+  );
+  --ploy-input-background: var(--ploy-neutral-primary);
+  --ploy-input-border: var(--ploy-neutral-primary-s5);
+  --destructive: oklch(0.168 0 0);
+  --border: var(--ploy-border-primary);
+  --background: var(--ploy-background-primary);
+  --foreground: var(--ploy-text-primary);
+  --card: var(--ploy-background-secondary);
+  --card-foreground: var(--ploy-text-primary);
+  --popover: var(--ploy-background-secondary);
+  --popover-foreground: var(--ploy-text-primary);
+  --primary: var(--ploy-background-inverse);
+  --primary-foreground: var(--ploy-text-inverse);
+  --secondary: var(--ploy-background-secondary);
+  --secondary-foreground: var(--ploy-text-primary);
+  --muted: var(--ploy-background-secondary);
+  --muted-foreground: var(--ploy-text-secondary);
+  --accent: var(--ploy-background-primary);
+  --accent-foreground: var(--ploy-text-primary);
+  --input: var(--ploy-input-border);
+  --ring: var(--ploy-border-inverse);
+
+  /* Color scales */
+  --ploy-neutral-primary-50: oklch(1 0 0);
+  --ploy-neutral-primary-100: oklch(0.964 0 0.2);
+  --ploy-neutral-primary-200: oklch(0.911 0 0.4);
+  --ploy-neutral-primary-300: oklch(0.849 0 0.6);
+  --ploy-neutral-primary-400: oklch(0.781 0 0.8);
+  --ploy-neutral-primary-500: oklch(0.708 0 1);
+  --ploy-neutral-primary-600: oklch(0.629 0 1.2);
+  --ploy-neutral-primary-700: oklch(0.547 0 1.4);
+  --ploy-neutral-primary-800: oklch(0.461 0 1.6);
+  --ploy-neutral-primary-900: oklch(0.372 0 1.8);
+  --ploy-neutral-primary-950: oklch(0.28 0 2);
+  --ploy-neutral-inverse-50: oklch(0.98 0 352);
+  --ploy-neutral-inverse-100: oklch(0.948 0 352.8);
+  --ploy-neutral-inverse-200: oklch(0.895 0 353.6);
+  --ploy-neutral-inverse-300: oklch(0.83 0 354.4);
+  --ploy-neutral-inverse-400: oklch(0.755 0 355.2);
+  --ploy-neutral-inverse-500: oklch(0.672 0 356);
+  --ploy-neutral-inverse-600: oklch(0.583 0 356.8);
+  --ploy-neutral-inverse-700: oklch(0.487 0 357.6);
+  --ploy-neutral-inverse-800: oklch(0.386 0 358.4);
+  --ploy-neutral-inverse-900: oklch(0.28 0 359.2);
+  --ploy-neutral-inverse-950: oklch(0.168 0 0);
+  --ploy-accent-primary-50: oklch(0.98 0 352);
+  --ploy-accent-primary-100: oklch(0.948 0 352.8);
+  --ploy-accent-primary-200: oklch(0.895 0 353.6);
+  --ploy-accent-primary-300: oklch(0.83 0 354.4);
+  --ploy-accent-primary-400: oklch(0.755 0 355.2);
+  --ploy-accent-primary-500: oklch(0.672 0 356);
+  --ploy-accent-primary-600: oklch(0.583 0 356.8);
+  --ploy-accent-primary-700: oklch(0.487 0 357.6);
+  --ploy-accent-primary-800: oklch(0.386 0 358.4);
+  --ploy-accent-primary-900: oklch(0.28 0 359.2);
+  --ploy-accent-primary-950: oklch(0.168 0 0);
+  --ploy-accent-secondary-50: oklch(1 0 0);
+  --ploy-accent-secondary-100: oklch(0.964 0 0.2);
+  --ploy-accent-secondary-200: oklch(0.911 0 0.4);
+  --ploy-accent-secondary-300: oklch(0.849 0 0.6);
+  --ploy-accent-secondary-400: oklch(0.781 0 0.8);
+  --ploy-accent-secondary-500: oklch(0.708 0 1);
+  --ploy-accent-secondary-600: oklch(0.629 0 1.2);
+  --ploy-accent-secondary-700: oklch(0.547 0 1.4);
+  --ploy-accent-secondary-800: oklch(0.461 0 1.6);
+  --ploy-accent-secondary-900: oklch(0.372 0 1.8);
+  --ploy-accent-secondary-950: oklch(0.28 0 2);
+
+  --font-heading: "NikkeiMaru", system-ui, -apple-system, sans-serif;
+  --font-body: "Geist", system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --font-eyebrow: "Geist", system-ui, -apple-system, sans-serif;
+  --font-button: "Geist", system-ui, -apple-system, sans-serif;
+
+  /* Typography role weights, letter-spacing, line-height */
+  --font-heading-weight: 500;
+  --font-heading-letter-spacing: normal;
+  --font-heading-line-height: 1.13;
+  --font-body-weight: 400;
+  --font-body-letter-spacing: normal;
+  --font-body-line-height: 1.25;
+  --font-button-weight: 400;
+  --font-button-letter-spacing: normal;
+  --font-button-line-height: 1.25;
+}
+
+.dark {
+  color-scheme: dark;
+
+  --ploy-neutral-primary: oklch(0 0 0);
+  --ploy-neutral-secondary: oklch(0.042 0 0);
+  --ploy-neutral-inverse: oklch(0.832 0 0);
+  --ploy-neutral-light: oklch(0.948 0 352.8);
+  --ploy-neutral-dark: oklch(0 0 0);
+  --ploy-neutral-primary-s0: color-mix(
+    in oklch,
+    var(--ploy-neutral-primary) 88%,
+    black
+  );
+  --ploy-neutral-primary-s1: var(--ploy-neutral-primary);
+  --ploy-neutral-primary-s2: var(--ploy-neutral-secondary);
+  --ploy-neutral-primary-s3: color-mix(
+    in oklch,
+    var(--ploy-neutral-primary) 95%,
+    var(--ploy-neutral-inverse)
+  );
+  --ploy-neutral-primary-s4: color-mix(
+    in oklch,
+    var(--ploy-neutral-primary) 88%,
+    var(--ploy-neutral-inverse)
+  );
+  --ploy-neutral-primary-s5: color-mix(
+    in oklch,
+    var(--ploy-neutral-primary) 76%,
+    var(--ploy-neutral-inverse)
+  );
+  --ploy-neutral-inverse-s0: color-mix(
+    in oklch,
+    var(--ploy-neutral-inverse) 88%,
+    white
+  );
+  --ploy-neutral-inverse-s1: var(--ploy-neutral-inverse);
+  --ploy-neutral-inverse-s2: color-mix(
+    in oklch,
+    var(--ploy-neutral-inverse) 84%,
+    var(--ploy-neutral-primary)
+  );
+  --ploy-neutral-inverse-s3: color-mix(
+    in oklch,
+    var(--ploy-neutral-inverse) 66%,
+    var(--ploy-neutral-primary)
+  );
+  --ploy-neutral-inverse-s4: color-mix(
+    in oklch,
+    var(--ploy-neutral-inverse) 48%,
+    var(--ploy-neutral-primary)
+  );
+  --ploy-neutral-inverse-s5: color-mix(
+    in oklch,
+    var(--ploy-neutral-inverse) 30%,
+    var(--ploy-neutral-primary)
+  );
+  --ploy-accent-primary: oklch(0.832 0 0);
+  --ploy-accent-secondary: oklch(0 0 0);
+  --ploy-accent-tertiary: oklch(0 0 0);
+  --ploy-text-primary: var(--ploy-neutral-inverse-100);
+  --ploy-text-secondary: oklch(0.427 0 0);
+  --ploy-text-inverse: var(--ploy-neutral-primary);
+  --ploy-text-inverse-secondary: color-mix(
+    in srgb,
+    var(--ploy-neutral-primary) 60%,
+    transparent
+  );
+  --ploy-text-on-accent-primary: oklch(0.042 0 0);
+  --ploy-text-on-accent-secondary: oklch(0.832 0 0);
+  --ploy-text-on-accent-tertiary: oklch(0.948 0 352.8);
+  --ploy-button-primary-background: var(--ploy-background-inverse);
+  --ploy-button-primary-text: var(--ploy-background-primary);
+  --ploy-button-primary-border: var(--ploy-background-inverse);
+  --ploy-button-secondary-background: var(--ploy-background-primary);
+  --ploy-button-secondary-text: var(--ploy-background-inverse);
+  --ploy-button-secondary-border: var(--ploy-background-inverse);
+  --ploy-background-primary: var(--ploy-neutral-primary-s1);
+  --ploy-background-secondary: var(--ploy-neutral-secondary);
+  --ploy-background-accent-primary: var(--ploy-accent-primary);
+  --ploy-background-accent-secondary: var(--ploy-accent-secondary);
+  --ploy-background-accent-tertiary: var(--ploy-accent-tertiary);
+  --ploy-background-inverse: var(--ploy-neutral-inverse-s1);
+  --ploy-border-primary: var(--ploy-neutral-primary-s5);
+  --ploy-border-inverse: color-mix(
+    in srgb,
+    var(--ploy-neutral-inverse-s0) 20%,
+    transparent
+  );
+  --ploy-input-background: var(--ploy-neutral-primary);
+  --ploy-input-border: var(--ploy-neutral-primary-s5);
+  --destructive: oklch(0.832 0 0);
+  --border: var(--ploy-border-primary);
+  --background: var(--ploy-background-primary);
+  --foreground: var(--ploy-text-primary);
+  --card: var(--ploy-background-secondary);
+  --card-foreground: var(--ploy-text-primary);
+  --popover: var(--ploy-background-secondary);
+  --popover-foreground: var(--ploy-text-primary);
+  --primary: var(--ploy-background-inverse);
+  --primary-foreground: var(--ploy-text-inverse);
+  --secondary: var(--ploy-background-secondary);
+  --secondary-foreground: var(--ploy-text-primary);
+  --muted: var(--ploy-background-secondary);
+  --muted-foreground: var(--ploy-text-secondary);
+  --accent: var(--ploy-background-primary);
+  --accent-foreground: var(--ploy-text-primary);
+  --input: var(--ploy-input-border);
+  --ring: var(--ploy-border-inverse);
+
+  /* Color scales */
+  --ploy-neutral-primary-50: oklch(0.98 0 352);
+  --ploy-neutral-primary-100: oklch(0.941 0 352.8);
+  --ploy-neutral-primary-200: oklch(0.877 0 353.6);
+  --ploy-neutral-primary-300: oklch(0.798 0 354.4);
+  --ploy-neutral-primary-400: oklch(0.708 0 355.2);
+  --ploy-neutral-primary-500: oklch(0.609 0 356);
+  --ploy-neutral-primary-600: oklch(0.501 0 356.8);
+  --ploy-neutral-primary-700: oklch(0.385 0 357.6);
+  --ploy-neutral-primary-800: oklch(0.263 0 358.4);
+  --ploy-neutral-primary-900: oklch(0.134 0 359.2);
+  --ploy-neutral-primary-950: oklch(0 0 0);
+  --ploy-neutral-inverse-50: oklch(0.98 0 352);
+  --ploy-neutral-inverse-100: oklch(0.948 0 354.67);
+  --ploy-neutral-inverse-200: oklch(0.897 0 357.33);
+  --ploy-neutral-inverse-300: oklch(0.833 0 0);
+  --ploy-neutral-inverse-400: oklch(0.789 0 0.29);
+  --ploy-neutral-inverse-500: oklch(0.724 0 0.57);
+  --ploy-neutral-inverse-600: oklch(0.649 0 0.86);
+  --ploy-neutral-inverse-700: oklch(0.566 0 1.14);
+  --ploy-neutral-inverse-800: oklch(0.476 0 1.43);
+  --ploy-neutral-inverse-900: oklch(0.38 0 1.71);
+  --ploy-neutral-inverse-950: oklch(0.28 0 2);
+  --ploy-accent-primary-50: oklch(0.98 0 352);
+  --ploy-accent-primary-100: oklch(0.948 0 354.67);
+  --ploy-accent-primary-200: oklch(0.897 0 357.33);
+  --ploy-accent-primary-300: oklch(0.833 0 0);
+  --ploy-accent-primary-400: oklch(0.789 0 0.29);
+  --ploy-accent-primary-500: oklch(0.724 0 0.57);
+  --ploy-accent-primary-600: oklch(0.649 0 0.86);
+  --ploy-accent-primary-700: oklch(0.566 0 1.14);
+  --ploy-accent-primary-800: oklch(0.476 0 1.43);
+  --ploy-accent-primary-900: oklch(0.38 0 1.71);
+  --ploy-accent-primary-950: oklch(0.28 0 2);
+  --ploy-accent-secondary-50: oklch(0.98 0 352);
+  --ploy-accent-secondary-100: oklch(0.941 0 352.8);
+  --ploy-accent-secondary-200: oklch(0.877 0 353.6);
+  --ploy-accent-secondary-300: oklch(0.798 0 354.4);
+  --ploy-accent-secondary-400: oklch(0.708 0 355.2);
+  --ploy-accent-secondary-500: oklch(0.609 0 356);
+  --ploy-accent-secondary-600: oklch(0.501 0 356.8);
+  --ploy-accent-secondary-700: oklch(0.385 0 357.6);
+  --ploy-accent-secondary-800: oklch(0.263 0 358.4);
+  --ploy-accent-secondary-900: oklch(0.134 0 359.2);
+  --ploy-accent-secondary-950: oklch(0 0 0);
+}
+
+.light {
+  color-scheme: light;
+
+  --ploy-neutral-primary: oklch(1 0 0);
+  --ploy-neutral-secondary: oklch(0.958 0 0);
+  --ploy-neutral-inverse: oklch(0.168 0 0);
+  --ploy-neutral-light: oklch(1 0 0);
+  --ploy-neutral-dark: oklch(0.168 0 0);
+  --ploy-neutral-primary-s0: white;
+  --ploy-neutral-primary-s1: var(--ploy-neutral-primary);
+  --ploy-neutral-primary-s2: var(--ploy-neutral-secondary);
+  --ploy-neutral-primary-s3: color-mix(
+    in oklch,
+    var(--ploy-neutral-primary) 95%,
+    var(--ploy-neutral-inverse)
+  );
+  --ploy-neutral-primary-s4: color-mix(
+    in oklch,
+    var(--ploy-neutral-primary) 88%,
+    var(--ploy-neutral-inverse)
+  );
+  --ploy-neutral-primary-s5: color-mix(
+    in oklch,
+    var(--ploy-neutral-primary) 76%,
+    var(--ploy-neutral-inverse)
+  );
+  --ploy-neutral-inverse-s0: color-mix(
+    in oklch,
+    var(--ploy-neutral-inverse) 88%,
+    black
+  );
+  --ploy-neutral-inverse-s1: var(--ploy-neutral-inverse);
+  --ploy-neutral-inverse-s2: color-mix(
+    in oklch,
+    var(--ploy-neutral-inverse) 84%,
+    var(--ploy-neutral-primary)
+  );
+  --ploy-neutral-inverse-s3: color-mix(
+    in oklch,
+    var(--ploy-neutral-inverse) 66%,
+    var(--ploy-neutral-primary)
+  );
+  --ploy-neutral-inverse-s4: color-mix(
+    in oklch,
+    var(--ploy-neutral-inverse) 48%,
+    var(--ploy-neutral-primary)
+  );
+  --ploy-neutral-inverse-s5: color-mix(
+    in oklch,
+    var(--ploy-neutral-inverse) 30%,
+    var(--ploy-neutral-primary)
+  );
+  --ploy-accent-primary: oklch(0.168 0 0);
+  --ploy-accent-secondary: oklch(1 0 0);
+  --ploy-accent-tertiary: oklch(1 0 0);
+  --ploy-text-primary: var(--ploy-neutral-inverse);
+  --ploy-text-secondary: var(--ploy-neutral-inverse-600);
+  --ploy-text-inverse: var(--ploy-neutral-primary);
+  --ploy-text-inverse-secondary: color-mix(
+    in srgb,
+    var(--ploy-neutral-primary) 60%,
+    transparent
+  );
+  --ploy-text-on-accent-primary: oklch(0.958 0 0);
+  --ploy-text-on-accent-secondary: oklch(0.168 0 0);
+  --ploy-text-on-accent-tertiary: oklch(0.168 0 0);
+  --ploy-button-primary-background: var(--ploy-background-inverse);
+  --ploy-button-primary-text: var(--ploy-neutral-primary-s0);
+  --ploy-button-primary-border: var(--ploy-text-primary);
+  --ploy-button-secondary-background: var(--ploy-neutral-primary-s0);
+  --ploy-button-secondary-text: var(--ploy-background-inverse);
+  --ploy-button-secondary-border: var(--ploy-text-primary);
+  --ploy-background-primary: var(--ploy-neutral-primary-s1);
+  --ploy-background-secondary: var(--ploy-neutral-secondary);
+  --ploy-background-accent-primary: var(--ploy-accent-primary);
+  --ploy-background-accent-secondary: var(--ploy-accent-secondary);
+  --ploy-background-accent-tertiary: var(--ploy-accent-tertiary);
+  --ploy-background-inverse: var(--ploy-neutral-inverse-s1);
+  --ploy-border-primary: var(--ploy-neutral-primary-s5);
+  --ploy-border-inverse: color-mix(
+    in srgb,
+    var(--ploy-neutral-inverse-s0) 20%,
+    transparent
+  );
+  --ploy-input-background: var(--ploy-neutral-primary);
+  --ploy-input-border: var(--ploy-neutral-primary-s5);
+  --destructive: oklch(0.168 0 0);
+  --border: var(--ploy-border-primary);
+  --background: var(--ploy-background-primary);
+  --foreground: var(--ploy-text-primary);
+  --card: var(--ploy-background-secondary);
+  --card-foreground: var(--ploy-text-primary);
+  --popover: var(--ploy-background-secondary);
+  --popover-foreground: var(--ploy-text-primary);
+  --primary: var(--ploy-background-inverse);
+  --primary-foreground: var(--ploy-text-inverse);
+  --secondary: var(--ploy-background-secondary);
+  --secondary-foreground: var(--ploy-text-primary);
+  --muted: var(--ploy-background-secondary);
+  --muted-foreground: var(--ploy-text-secondary);
+  --accent: var(--ploy-background-primary);
+  --accent-foreground: var(--ploy-text-primary);
+  --input: var(--ploy-input-border);
+  --ring: var(--ploy-border-inverse);
+
+  /* Color scales */
+  --ploy-neutral-primary-50: oklch(1 0 0);
+  --ploy-neutral-primary-100: oklch(0.964 0 0.2);
+  --ploy-neutral-primary-200: oklch(0.911 0 0.4);
+  --ploy-neutral-primary-300: oklch(0.849 0 0.6);
+  --ploy-neutral-primary-400: oklch(0.781 0 0.8);
+  --ploy-neutral-primary-500: oklch(0.708 0 1);
+  --ploy-neutral-primary-600: oklch(0.629 0 1.2);
+  --ploy-neutral-primary-700: oklch(0.547 0 1.4);
+  --ploy-neutral-primary-800: oklch(0.461 0 1.6);
+  --ploy-neutral-primary-900: oklch(0.372 0 1.8);
+  --ploy-neutral-primary-950: oklch(0.28 0 2);
+  --ploy-neutral-inverse-50: oklch(0.98 0 352);
+  --ploy-neutral-inverse-100: oklch(0.948 0 352.8);
+  --ploy-neutral-inverse-200: oklch(0.895 0 353.6);
+  --ploy-neutral-inverse-300: oklch(0.83 0 354.4);
+  --ploy-neutral-inverse-400: oklch(0.755 0 355.2);
+  --ploy-neutral-inverse-500: oklch(0.672 0 356);
+  --ploy-neutral-inverse-600: oklch(0.583 0 356.8);
+  --ploy-neutral-inverse-700: oklch(0.487 0 357.6);
+  --ploy-neutral-inverse-800: oklch(0.386 0 358.4);
+  --ploy-neutral-inverse-900: oklch(0.28 0 359.2);
+  --ploy-neutral-inverse-950: oklch(0.168 0 0);
+  --ploy-accent-primary-50: oklch(0.98 0 352);
+  --ploy-accent-primary-100: oklch(0.948 0 352.8);
+  --ploy-accent-primary-200: oklch(0.895 0 353.6);
+  --ploy-accent-primary-300: oklch(0.83 0 354.4);
+  --ploy-accent-primary-400: oklch(0.755 0 355.2);
+  --ploy-accent-primary-500: oklch(0.672 0 356);
+  --ploy-accent-primary-600: oklch(0.583 0 356.8);
+  --ploy-accent-primary-700: oklch(0.487 0 357.6);
+  --ploy-accent-primary-800: oklch(0.386 0 358.4);
+  --ploy-accent-primary-900: oklch(0.28 0 359.2);
+  --ploy-accent-primary-950: oklch(0.168 0 0);
+  --ploy-accent-secondary-50: oklch(1 0 0);
+  --ploy-accent-secondary-100: oklch(0.964 0 0.2);
+  --ploy-accent-secondary-200: oklch(0.911 0 0.4);
+  --ploy-accent-secondary-300: oklch(0.849 0 0.6);
+  --ploy-accent-secondary-400: oklch(0.781 0 0.8);
+  --ploy-accent-secondary-500: oklch(0.708 0 1);
+  --ploy-accent-secondary-600: oklch(0.629 0 1.2);
+  --ploy-accent-secondary-700: oklch(0.547 0 1.4);
+  --ploy-accent-secondary-800: oklch(0.461 0 1.6);
+  --ploy-accent-secondary-900: oklch(0.372 0 1.8);
+  --ploy-accent-secondary-950: oklch(0.28 0 2);
+}
+
+@font-face {
+  font-family: Geist;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:
+    url("https://storage.googleapis.com/ployai/6c0efd15-6df0-44fc-b9ca-108cc954d4c2/user/4e24386c-geist-latin-400-normal-dska1yzt.woff2")
+      format("woff2"),
+    url("https://storage.googleapis.com/ployai/6c0efd15-6df0-44fc-b9ca-108cc954d4c2/user/55f1c8fb-geist-latin-400-normal-bnfbi-1n.woff")
+      format("woff");
+  unicode-range:
+    U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308,
+    U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF,
+    U+FFFD;
+}
+
+@font-face {
+  font-family: Geist;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src:
+    url("https://storage.googleapis.com/ployai/6c0efd15-6df0-44fc-b9ca-108cc954d4c2/user/ace05399-geist-latin-600-normal-c4xfstoc.woff2")
+      format("woff2"),
+    url("https://storage.googleapis.com/ployai/6c0efd15-6df0-44fc-b9ca-108cc954d4c2/user/d67e39d9-geist-latin-600-normal-cvyqadjg.woff")
+      format("woff");
+  unicode-range:
+    U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308,
+    U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF,
+    U+FFFD;
+}
+
+@font-face {
+  font-family: NikkeiMaru;
+  font-weight: 500;
+  font-display: swap;
+  src:
+    url("https://storage.googleapis.com/ployai/6c0efd15-6df0-44fc-b9ca-108cc954d4c2/user/735a395e-ppnikkeimaru-medium-bqcci-g-.woff2")
+      format("woff2"),
+    url("https://storage.googleapis.com/ployai/6c0efd15-6df0-44fc-b9ca-108cc954d4c2/user/18eb70fa-ppnikkeimaru-medium-c2pzx8yx.woff")
+      format("woff");
+}
+
+@font-face {
+  font-family: "Geist Latin 600 Normal C4XfSTOc";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("https://storage.googleapis.com/ployai/6c0efd15-6df0-44fc-b9ca-108cc954d4c2/user/ace05399-geist-latin-600-normal-c4xfstoc.woff2")
+    format("woff2");
+}
+
+@font-face {
+  font-family: "Geist Latin 400 Normal DSkA1yZt";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("https://storage.googleapis.com/ployai/6c0efd15-6df0-44fc-b9ca-108cc954d4c2/user/4e24386c-geist-latin-400-normal-dska1yzt.woff2")
+    format("woff2");
+}
+
+html {
+  font-family: var(--font-body);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-ploy-background-primary text-ploy-text-primary;
+  }
+  :where(mark) {
+    background-color: transparent;
+    color: inherit;
+  }
+
+  /* Descendant selectors */
+  img,
+  picture,
+  video,
+  canvas,
+  svg {
+    display: block;
+    max-width: 100%;
+  }
+  /* Keyframe animations */
+  @keyframes _rotate_1vkm5_1 {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes _rotate-gradient_1vkm5_1 {
+    0% {
+      --angle: 0deg;
+    }
+    100% {
+      --angle: 360deg;
+    }
+  }
+  @keyframes _rotate_15z60_1 {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes _rotate-gradient_15z60_1 {
+    0% {
+      --angle: 0deg;
+    }
+    100% {
+      --angle: 360deg;
+    }
+  }
+  @keyframes _rotate_1ed9q_1 {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes _rotate-gradient_1ed9q_1 {
+    0% {
+      --angle: 0deg;
+    }
+    100% {
+      --angle: 360deg;
+    }
+  }
+  @keyframes _rotate_3kpj7_1 {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes _rotate-gradient_3kpj7_1 {
+    0% {
+      --angle: 0deg;
+    }
+    100% {
+      --angle: 360deg;
+    }
+  }
+  @keyframes _rotate_1xazz_1 {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes _rotate-gradient_1xazz_1 {
+    0% {
+      --angle: 0deg;
+    }
+    100% {
+      --angle: 360deg;
+    }
+  }
+  @keyframes _rotate_1mpjf_1 {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes _rotate-gradient_1mpjf_1 {
+    0% {
+      --angle: 0deg;
+    }
+    100% {
+      --angle: 360deg;
+    }
+  }
+  @keyframes _rotate_e5zvc_1 {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes _rotate-gradient_e5zvc_1 {
+    0% {
+      --angle: 0deg;
+    }
+    100% {
+      --angle: 360deg;
+    }
+  }
+  @keyframes _rotate_473e6_1 {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes _rotate-gradient_473e6_1 {
+    0% {
+      --angle: 0deg;
+    }
+    100% {
+      --angle: 360deg;
+    }
+  }
+  @keyframes _rotate_1ea1g_1 {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes _rotate-gradient_1ea1g_1 {
+    0% {
+      --angle: 0deg;
+    }
+    100% {
+      --angle: 360deg;
+    }
+  }
+  @keyframes _rotate_41bbq_1 {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes _rotate-gradient_41bbq_1 {
+    0% {
+      --angle: 0deg;
+    }
+    100% {
+      --angle: 360deg;
+    }
+  }
+  @keyframes _rotate_acr29_1 {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes _rotate-gradient_acr29_1 {
+    0% {
+      --angle: 0deg;
+    }
+    100% {
+      --angle: 360deg;
+    }
+  }
+  @keyframes _scroll_acr29_1 {
+    0% {
+      transform: translate(0px);
+    }
+    100% {
+      transform: translate(calc(-100% - var(--gap)));
+    }
+  }
+  @keyframes _rotate_vj1d6_1 {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes _rotate-gradient_vj1d6_1 {
+    0% {
+      --angle: 0deg;
+    }
+    100% {
+      --angle: 360deg;
+    }
+  }
+  @keyframes _rotate_jwpym_1 {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes _rotate-gradient_jwpym_1 {
+    0% {
+      --angle: 0deg;
+    }
+    100% {
+      --angle: 360deg;
+    }
+  }
+  @keyframes _rotate_1e9pd_1 {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes _rotate-gradient_1e9pd_1 {
+    0% {
+      --angle: 0deg;
+    }
+    100% {
+      --angle: 360deg;
+    }
+  }
+  @keyframes _rotate_1y3a1_1 {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes _rotate-gradient_1y3a1_1 {
+    0% {
+      --angle: 0deg;
+    }
+    100% {
+      --angle: 360deg;
+    }
+  }
+  @keyframes _dash-circle_1y3a1_1 {
+    100% {
+      stroke-dashoffset: 0;
+    }
+  }
+  @keyframes _dash-check_1y3a1_1 {
+    100% {
+      stroke-dasharray: 54;
+    }
+  }
+  @keyframes _dash-circle-rotate_1y3a1_1 {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes _rotate_2qzle_1 {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes _rotate-gradient_2qzle_1 {
+    0% {
+      --angle: 0deg;
+    }
+    100% {
+      --angle: 360deg;
+    }
+  }
+  @keyframes _rotate_1gh40_1 {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes _rotate-gradient_1gh40_1 {
+    0% {
+      --angle: 0deg;
+    }
+    100% {
+      --angle: 360deg;
+    }
+  }
+  @keyframes _rotate_uca00_1 {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes _rotate-gradient_uca00_1 {
+    0% {
+      --angle: 0deg;
+    }
+    100% {
+      --angle: 360deg;
+    }
+  }
+  @keyframes _rotate_b0vm8_1 {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes _rotate-gradient_b0vm8_1 {
+    0% {
+      --angle: 0deg;
+    }
+    100% {
+      --angle: 360deg;
+    }
+  }
+  @keyframes _rotate_1j5qs_1 {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes _rotate-gradient_1j5qs_1 {
+    0% {
+      --angle: 0deg;
+    }
+    100% {
+      --angle: 360deg;
+    }
+  }
+  @keyframes _rotate_1y4zn_1 {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes _rotate-gradient_1y4zn_1 {
+    0% {
+      --angle: 0deg;
+    }
+    100% {
+      --angle: 360deg;
+    }
+  }
+  @keyframes _rotate_ocxz8_1 {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes _rotate-gradient_ocxz8_1 {
+    0% {
+      --angle: 0deg;
+    }
+    100% {
+      --angle: 360deg;
+    }
+  }
+  @keyframes _rotate_1sp30_1 {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes _rotate-gradient_1sp30_1 {
+    0% {
+      --angle: 0deg;
+    }
+    100% {
+      --angle: 360deg;
+    }
+  }
+}
+
+/* Hover & responsive fallback rules */
+[data-ploy-hover-anchor~="h1"]:hover [data-ploy-hover~="h1"] {
+  overflow-x: hidden !important;
+  overflow-y: hidden !important;
+  transition-delay: 0s !important;
+}
+[data-ploy-hover-anchor~="h2"]:hover [data-ploy-hover~="h2"] {
+  overflow-x: hidden !important;
+  overflow-y: hidden !important;
+  translate: 0 -100% !important;
+  transition-delay: 0s !important;
+}
+[data-ploy-hover-anchor~="h3"]:hover [data-ploy-hover~="h3"] {
+  translate: 0px !important;
+  transition-delay: 0s !important;
+}
+[data-ploy-hover-anchor~="h4"]:hover::before {
+  opacity: 0.5 !important;
+  filter: blur(1.75rem) !important;
+}
+[data-ploy-hover-anchor~="h5"]:hover::after {
+  opacity: 0.5 !important;
+}
+[data-ploy-hover-anchor~="h6"]:hover [data-ploy-hover~="h6"] {
+  animation-play-state: paused !important;
+}
+[data-ploy-hover-anchor~="h7"]:hover [data-ploy-hover~="h7"] {
+  filter: grayscale(0) !important;
+}
+:root {
+  --spacing-xxs: 4px;
+  --spacing-l: 32px;
+  --header-height: 74px;
+  --header-banner-height: 30px;
+}
+
+/* Leadbay signature grain/noise overlay for every brand-color block. */
