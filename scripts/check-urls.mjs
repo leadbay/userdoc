@@ -57,9 +57,12 @@ const REDIRECTS = {
   "/doc/product-guides/enrichment": "/doc/product-guides/contact-enrichment",
   "/doc/dashboard": "/doc/product-guides/manager-dashboard",
   "/doc/contact-us": "/doc/contact-us/support",
-  "/doc/overview/best-practice-guides/leadbay-for-sales": "/doc/best-practices/leadbay-for-sales-reps",
-  "/doc/overview/best-practice-guides/leadbay-for-sales-reps": "/doc/best-practices/leadbay-for-sales-reps",
-  "/doc/overview/best-practice-guides/leadbay-for-managers": "/doc/best-practices/leadbay-for-managers",
+  "/doc/overview/best-practice-guides/leadbay-for-sales":
+    "/doc/best-practices/leadbay-for-sales-reps",
+  "/doc/overview/best-practice-guides/leadbay-for-sales-reps":
+    "/doc/best-practices/leadbay-for-sales-reps",
+  "/doc/overview/best-practice-guides/leadbay-for-managers":
+    "/doc/best-practices/leadbay-for-managers",
   "/doc/product-guides/leadbay-mcp": "/doc/leadbay-mcp/what-is-leadbay-mcp",
   [`${FR}/product-guides/onboarding`]: `${FR}/guides-produit/onboarding`,
   [`${FR}/product-guides/lenses`]: `${FR}/guides-produit/lenses`,
@@ -80,6 +83,8 @@ const PRODUCT_LINKS = [
   "/doc/leadbay-mcp/quickstart",
   "/doc/leadbay-mcp",
   "/oauth-apps",
+  // GitBook matched addresses whatever their case.
+  "/DOC/Product-Guides/Onboarding",
 ];
 
 const FILES = {
@@ -90,6 +95,9 @@ const FILES = {
   "/doc/leadbay-mcp/quickstart.md": "text/markdown",
   [`${FR}/readme.md`]: "text/markdown",
   "/doc/sitemap.xml": "xml",
+  "/doc/sitemap-pages.xml": "xml",
+  [`${FR}/sitemap-pages.xml`]: "xml",
+  "/sitemap.xml": "xml",
   "/robots.txt": "text/plain",
 };
 
@@ -100,27 +108,61 @@ const fail = (msg) => {
 };
 
 async function get(path, redirect = "manual") {
-  return fetch(`${base}${path}`, { redirect, headers: { "user-agent": "leadbay-docs-check" } });
+  return fetch(`${base}${path}`, {
+    redirect,
+    headers: { "user-agent": "leadbay-docs-check" },
+  });
 }
 
-const pathOf = (location) => new URL(location, base).pathname.replace(/\/$/, "") || "/";
+const pathOf = (location) =>
+  new URL(location, base).pathname.replace(/\/$/, "") || "/";
+
+let images = 0;
+async function checkImages(path, html) {
+  const visible = html.replace(/<!--[\s\S]*?-->/g, "");
+  const srcs = [...visible.matchAll(/<img[^>]+src="([^"]+)"/g)].map((m) =>
+    m[1].replace(/&amp;/g, "&"),
+  );
+  await Promise.all(
+    srcs.map(async (src) => {
+      images += 1;
+      const res = await fetch(new URL(src, `${base}${path}`), {
+        method: "GET",
+      });
+      if (res.status !== 200)
+        fail(`${path}: image ${decodeURIComponent(src)} answers ${res.status}`);
+    }),
+  );
+}
 
 async function checkPage(path) {
   const res = await get(path);
   if (res.status === 200) {
-    if (!(res.headers.get("content-type") ?? "").includes("text/html")) fail(`${path}: 200 but not HTML`);
+    if (!(res.headers.get("content-type") ?? "").includes("text/html"))
+      fail(`${path}: 200 but not HTML`);
+    await checkImages(path, await res.text());
     return;
   }
   // A trailing-slash normalisation to the same page is fine.
-  if (res.status >= 300 && res.status < 400 && pathOf(res.headers.get("location")) === path) return;
+  if (
+    res.status >= 300 &&
+    res.status < 400 &&
+    pathOf(res.headers.get("location")) === path
+  ) {
+    const page = await get(path, "follow");
+    await checkImages(new URL(page.url).pathname, await page.text());
+    return;
+  }
   fail(`${path}: ${res.status}`);
 }
 
 async function checkRedirect(from, to) {
   const res = await get(from);
   const location = res.headers.get("location");
-  if (res.status < 300 || res.status >= 400 || !location) return fail(`${from}: ${res.status}, expected redirect to ${to}`);
-  if (pathOf(location) !== to) return fail(`${from}: redirects to ${pathOf(location)}, expected ${to}`);
+  if (res.status < 300 || res.status >= 400 || !location)
+    return fail(`${from}: ${res.status}, expected redirect to ${to}`);
+  if (pathOf(location) !== to)
+    return fail(`${from}: redirects to ${pathOf(location)}, expected ${to}`);
   const end = await get(from, "follow");
   if (end.status !== 200) fail(`${from}: ends on ${end.status}`);
 }
@@ -133,17 +175,30 @@ async function checkFinal(path) {
 async function checkFile(path, type) {
   const res = await get(path, "follow");
   const contentType = res.headers.get("content-type") ?? "";
-  if (res.status !== 200 || !contentType.includes(type)) fail(`${path}: ${res.status} ${contentType}`);
+  if (res.status !== 200 || !contentType.includes(type))
+    fail(`${path}: ${res.status} ${contentType}`);
 }
 
 const pages = [...EN_PAGES, ...FR_PAGES];
 await Promise.all(pages.map(checkPage));
-await Promise.all(Object.entries(REDIRECTS).map(([from, to]) => checkRedirect(from, to)));
+await Promise.all(
+  Object.entries(REDIRECTS).map(([from, to]) => checkRedirect(from, to)),
+);
 await Promise.all(PRODUCT_LINKS.map(checkFinal));
-await Promise.all(Object.entries(FILES).map(([path, type]) => checkFile(path, type)));
+await Promise.all(
+  Object.entries(FILES).map(([path, type]) => checkFile(path, type)),
+);
 const missing = await get("/doc/this-page-does-not-exist");
-if (missing.status !== 404) fail(`unknown page answered ${missing.status}, expected 404`);
+if (missing.status !== 404)
+  fail(`unknown page answered ${missing.status}, expected 404`);
 
-const total = pages.length + Object.keys(REDIRECTS).length + PRODUCT_LINKS.length + Object.keys(FILES).length + 1;
-console.log(`${base}: ${total - failures}/${total} checks passed (${pages.length} pages, ${Object.keys(REDIRECTS).length} old addresses, ${PRODUCT_LINKS.length} product links, ${Object.keys(FILES).length} files, 1 missing page)`);
+const total =
+  pages.length +
+  Object.keys(REDIRECTS).length +
+  PRODUCT_LINKS.length +
+  Object.keys(FILES).length +
+  1;
+console.log(
+  `${base}: ${total - failures}/${total} checks passed, ${images} images (${pages.length} pages, ${Object.keys(REDIRECTS).length} old addresses, ${PRODUCT_LINKS.length} product links, ${Object.keys(FILES).length} files, 1 missing page)`,
+);
 process.exit(failures ? 1 : 0);

@@ -45,11 +45,17 @@ jobs:
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
       - name: Check the Ploy token
         run: |
+          if [ -z "$PLOY_API_TOKEN" ]; then
+            echo "::error::The PLOY_API_TOKEN secret is missing. Create a token in Ploy (Leadbay workspace, Settings, Developer, API tokens, 365 days) and run: gh secret set PLOY_API_TOKEN -R leadbay/userdoc"
+            exit 1
+          fi
           ploy whoami | tee whoami.txt
           days=$(grep -oiE '[0-9]+ days?' whoami.txt | head -1 | grep -oE '[0-9]+' || true)
           if [ -n "$days" ] && [ "$days" -lt 30 ]; then
             echo "::warning::The PLOY_API_TOKEN secret expires in $days days. Create a new token in Ploy (Leadbay workspace, Settings, Developer, API tokens) and replace the secret."
           fi
       - run: scripts/deploy-ploy.sh production
+      # The site's own Ploy address: docs.leadbay.app may still point at
+      # GitBook during the move, and this checks what was just published.
       - name: Every old address still answers
-        run: node scripts/check-urls.mjs https://docs.leadbay.app
+        run: node scripts/check-urls.mjs https://leadbay-docs-59173b50.ploy.build

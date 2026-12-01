@@ -26,8 +26,9 @@ trap 'rm -rf "$WORK"' EXIT
 # Copy exactly what is committed here, so local build output never ships.
 mkdir "$WORK/src"
 git -C "$ROOT" archive HEAD | tar -x -C "$WORK/src"
-# Ploy's agent may add generated runtime files; keep those it ignores.
-rsync -a --delete --exclude .git --exclude-from="$WORK/src/.gitignore" "$WORK/src/" "$WORK/site/"
+# Mirror the commit. No ignore rules here: .gitignore lists "Capture d*", yet
+# screenshots with that name are committed and must ship.
+rsync -a --delete --exclude .git "$WORK/src/" "$WORK/site/"
 
 cd "$WORK/site"
 git add -A

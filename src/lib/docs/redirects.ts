@@ -44,7 +44,9 @@ export function legacyTarget(rawPath: string): string | undefined {
   let rest = path.slice(space.prefix.length).replace(/^\//, "");
   rest = rest.replace(/\.md$/i, "").replace(/(^|\/)readme$/i, "");
   // A menu group's own address opens its first page, as on GitBook.
-  const group = navFor(space.lang).find((g) => g.title && slugify(g.title) === rest);
+  const group = navFor(space.lang).find(
+    (g) => g.title && slugify(g.title) === rest,
+  );
   if (group) return group.pages[0].url;
   const candidates = rest ? [`${rest}.md`, `${rest}/README.md`] : ["README.md"];
   for (const candidate of candidates) {
