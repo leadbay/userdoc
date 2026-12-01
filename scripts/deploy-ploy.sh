@@ -39,7 +39,12 @@ else
     commit -q -m "Sync from leadbay/userdoc@$SHA"
   git push -q ployspace HEAD:main
 fi
-"$PLOY" site git sync --site "$PLOY_SITE_ID" >/dev/null
+# Ploy answers "Sandbox is starting up" while the site's sandbox wakes; retry.
+for attempt in 1 2 3 4 5 6; do
+  if "$PLOY" site git sync --site "$PLOY_SITE_ID" >/dev/null; then break; fi
+  [ "$attempt" = 6 ] && { echo "ploy site git sync kept failing" >&2; exit 1; }
+  sleep 30
+done
 
 OUT="$("$PLOY" site publish --site "$PLOY_SITE_ID" --target "$TARGET" --json)"
 OP="$(printf '%s' "$OUT" | sed -n 's/.*"operationId":"\([^"]*\)".*/\1/p')"

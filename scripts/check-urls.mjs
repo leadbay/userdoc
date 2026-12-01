@@ -107,8 +107,32 @@ const fail = (msg) => {
   console.log(`FAIL ${msg}`);
 };
 
+// A few requests at a time: a burst of hundreds times out on some networks.
+let active = 0;
+const queue = [];
+async function limited(fn) {
+  if (active >= 8) await new Promise((resolve) => queue.push(resolve));
+  active += 1;
+  try {
+    return await fn();
+  } finally {
+    active -= 1;
+    queue.shift()?.();
+  }
+}
+
+async function fetchRetry(url, init) {
+  for (let attempt = 1; ; attempt += 1) {
+    try {
+      return await limited(() => fetch(url, init));
+    } catch (error) {
+      if (attempt === 3) throw error;
+    }
+  }
+}
+
 async function get(path, redirect = "manual") {
-  return fetch(`${base}${path}`, {
+  return fetchRetry(`${base}${path}`, {
     redirect,
     headers: { "user-agent": "leadbay-docs-check" },
   });
@@ -126,7 +150,7 @@ async function checkImages(path, html) {
   await Promise.all(
     srcs.map(async (src) => {
       images += 1;
-      const res = await fetch(new URL(src, `${base}${path}`), {
+      const res = await fetchRetry(new URL(src, `${base}${path}`), {
         method: "GET",
       });
       if (res.status !== 200)
