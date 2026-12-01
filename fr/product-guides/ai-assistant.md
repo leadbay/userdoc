@@ -38,7 +38,7 @@ Comment l'IA comprend ce qui fait un bon et un mauvais lead : un **Résumé**, u
 
 ### Mots-clés à associer aux profils de leads
 
-Les mots-clés que l'IA recherche dans chaque lead, chacun avec un **Score**. Les mots-clés trouvés apparaissent dans la fiche lead et s'ajoutent à son score. Dans l'application, cette section s'intitule **Mots-clés à associés aux profils de leads**.
+Les mots-clés que l'IA recherche dans chaque lead, chacun avec un **Score**. Les mots-clés trouvés apparaissent dans la fiche lead et s'ajoutent à son score.
 
 ### Questions de qualification
 
