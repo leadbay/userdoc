@@ -3,16 +3,22 @@
 Leadbay MCP fonctionne mieux quand vous parlez à Claude comme à un collègue — décrivez le résultat, pas l'outil. Voici une bibliothèque de prompts qui fonctionnent d'emblée, regroupés par objectif. Copiez, adaptez, et appropriez-vous-les.
 
 {% hint style="success" %}
-**Mieux dans le chat Claude.** Les résultats riches ci-dessous — tableaux de leads classés, cartes de tournée interactives et brouillons prêts à envoyer — s'affichent nativement là. Les autres clients MCP fonctionnent aussi, mais retombent en texte brut quand ils ne supportent pas ces vues.
+**Mieux dans le chat Claude.** Les résultats riches ci-dessous — tableaux de leads classés, cartes de tournée interactives et brouillons prêts à envoyer — s'affichent nativement là. Sur ChatGPT et sur les assistants capables d'afficher des MCP Apps (GitHub Copilot dans VS Code, Goose…), Leadbay affiche plutôt ses propres tableaux : les leads du jour s'ouvrent dans le **Lead Triage Board**, un déplacement ouvre le **planificateur d'itinéraire**, et un nouvel utilisateur voit le **tableau de bienvenue**. Les autres clients MCP fonctionnent aussi, mais retombent en texte brut.
 {% endhint %}
 
 ---
 
 ## C'est votre première fois
 
+> *Qu'est-ce que Leadbay peut faire ?*
+
+> *Je découvre Leadbay.*
+
+Claude ouvre le **tableau de bienvenue** : ce que l'IA de Leadbay a appris de votre activité (signaux d'intention, questions de qualification, votre profil d'acheteur idéal) et ce que vous pouvez demander, chaque action à un clic. Un simple « bonjour » comme tout premier message l'ouvre aussi.
+
 > *Fais-moi découvrir Leadbay.*
 
-> *Je débute — comment ça marche ?*
+> *Comment ça marche ?*
 
 > *Fais-moi visiter.*
 
@@ -35,6 +41,16 @@ Vous voulez l'explication sans les clics ? Demandez plutôt *« donne-moi un ape
 Claude récupère votre lot frais, le classe, et propose une courte liste. Il n'effectue aucune action tant que vous ne le demandez pas :
 
 <figure><img src="../../.gitbook/assets/mcp-pull-leads-shortlist.png" alt="Un tableau de prospects classés — fit, raison de qualification et contact — suivi du choix par Claude des deux à ouvrir en premier"><figcaption><p>« Récupère mes meilleurs nouveaux prospects et dis-moi lesquels valent la peine d'être ouverts en premier. » Claude renvoie un tableau classé — fit, raison de qualification et meilleur contact — puis désigne les deux premiers avec une justification pour chacun.</figcaption></figure>
+
+---
+
+## Trouver de nouvelles entreprises
+
+> *Trouve-moi 10 salles de sport autour de Lyon qui pourraient acheter nos revêtements de sol.*
+
+> *Donne-moi le top 50 des comptes à activer.*
+
+Décrivez qui vous cherchez et Leadbay recherche de nouvelles entreprises qui correspondent, scorées selon leur fit et, si vous êtes d'accord, qualifiées avec un contact. « Le top des comptes à activer » construit un plan classé des comptes à aller chercher, chacun avec sa raison, un argumentaire et une checklist.
 
 ---
 
@@ -74,13 +90,15 @@ Claude renvoie une fiche de recherche avec le score de l'entreprise, pourquoi el
 
 > *Je vais à Jacksonville dans 3 jours — planifie mes visites.*
 
-> *Je m'envole pour Berlin jeudi — qui devrais-je rencontrer sur place ?*
+> *Je vais à Chicago jeudi — qui devrais-je rencontrer sur place ?*
 
 > *Montre mes relances autour de Lyon sur une carte.*
 
 > *Donne-moi 3 clients existants, 3 leads qualifiés et 3 nouveaux prospects près de Limoges, sur une seule carte.*
 
-Ces prompts s'affichent sur une carte là où votre client le permet, avec le meilleur contact et une raison en une ligne par étape. Voici la tournée new-yorkaise ci-dessus, planifiée et cartographiée en une seule réponse :
+> *Planifie ma tournée de jeudi.*
+
+Ces prompts s'affichent sur une carte là où votre client le permet, avec le meilleur contact et une raison en une ligne par étape. Chaque espace Leadbay couvre un seul pays, la France ou les États-Unis : demandez des lieux dans le vôtre. Voici la tournée new-yorkaise ci-dessus, planifiée et cartographiée en une seule réponse :
 
 <figure><img src="../../.gitbook/assets/mcp-tour-plan-nyc.png" alt="Claude planifie une tournée de prospection de deux jours à New York — une carte interactive avec un itinéraire Jour 1/Jour 2 et une fiche d'étapes détaillée"><figcaption><p>« Je vais à New York dans 2 jours — planifie une tournée de prospection. » Claude choisit les comptes les mieux scorés, trace un itinéraire de deux jours de Brooklyn à Harlem sur une carte interactive, et regroupe le tout dans une campagne <strong>NYC Tour</strong> — comptes qualifiés plus nouvelles découvertes à fort score, chacun avec horaire et contact.</figcaption></figure>
 
@@ -97,6 +115,14 @@ Ces prompts s'affichent sur une carte là où votre client le permet, avec le me
 > *Je viens d'envoyer un email à Jane chez Acme. Journalise-le comme prospection.*
 
 > *J'ai appelé Acme ce matin et laissé un message vocal — note-le.*
+
+> *On a gagné Acme. Passe-le en gagné.*
+
+> *Qui dois-je appeler aujourd'hui ?*
+
+> *Synchronise ma prospection.*
+
+« Qui dois-je appeler aujourd'hui ? » lance une session d'appels sur vos relances, une lens ou une campagne, et enregistre chaque résultat à mesure que vous le dictez. « Synchronise ma prospection » lit votre boîte mail et votre agenda (si votre assistant y est connecté) et journalise chaque email et rendez-vous avec un lead Leadbay.
 
 La rédaction est en lecture seule. La journalisation écrit l'activité sur votre compte. Un brouillon revient sous forme de plusieurs variantes prêtes à envoyer, chacune avec un angle différent :
 
@@ -168,6 +194,8 @@ Les campagnes persistent un cohorte de leads triés sur le volet que votre équi
 
 > *Envoie un feedback à l'équipe : les scores de leads me semblent décalés cette semaine.*
 
+La recharge n'est pas disponible dans ChatGPT : là, achetez des crédits ou changez de plan depuis votre compte Leadbay.
+
 ---
 
 ## Tout enchaîner
@@ -176,7 +204,7 @@ Vous pouvez demander toute une séquence en un seul message, ou la construire to
 
 > *Récupère les leads du jour, recherche le meilleur, et rédige-moi un email pour lui.*
 
-> *Montre-moi mes relances près de Madrid, mets-les sur une carte, et prépare la prospection pour les trois plus proches.*
+> *Montre-moi mes relances près de Marseille, mets-les sur une carte, et prépare la prospection pour les trois plus proches.*
 
 Claude conserve le contexte au fil de la conversation — une fois qu'il a fait remonter un lead, vous pouvez continuer à parler du « meilleur » ou de « cette entreprise » sans vous répéter. Voici ce premier prompt exécuté de bout en bout :
 

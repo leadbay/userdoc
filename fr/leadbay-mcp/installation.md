@@ -2,14 +2,17 @@
 
 Choisissez votre client ci-dessous. Chacun prend deux minutes et **aucun ne nécessite de jeton d'API** — vous ajoutez une URL de serveur, vous vous connectez une fois avec votre compte Leadbay dans le navigateur, et c'est relié.
 
-Il existe **deux URLs de serveur** — choisissez celle correspondant à l'instance Leadbay sur laquelle se trouve votre compte :
+L'URL du serveur dépend de votre **assistant**, pas de votre région. Chaque URL fonctionne pour les comptes France comme US : votre connexion indique à Leadbay sur quelle instance se trouve votre compte.
 
-| Région | URL du serveur |
+| Assistant | URL du serveur |
 |---|---|
-| 🇫🇷 France / UE | `https://mcp.leadbay.app/fr/mcp` |
-| 🇺🇸 US | `https://mcp.leadbay.app/mcp` |
+| Claude (Claude.ai, Claude Desktop, Claude Code) et Codex | `https://mcp.leadbay.app/mcp` |
+| ChatGPT | `https://mcp.leadbay.app/chatgpt/mcp` |
+| Tout autre assistant (GitHub Copilot, Microsoft Copilot Studio, Goose, Cursor…) | `https://mcp.leadbay.app/apps/mcp` |
 
-Les étapes ci-dessous montrent l'URL France — sur l'instance US, remplacez simplement par `/mcp`.
+Vous vous êtes connecté avec `https://mcp.leadbay.app/fr/mcp` ? Cette URL fonctionne toujours, exactement comme `/mcp`.
+
+Déjà connecté à Leadbay ? La page **Installer Leadbay MCP** de l'application web ([leadbay.app/mcp](https://leadbay.app/mcp), ou **Leadbay MCP est disponible → Configurer maintenant** dans la barre latérale) a un bouton **Ajouter à** pour Claude, ChatGPT et Copilot, avec la bonne URL et les étapes pour chacun.
 
 Il vous faut un [compte Leadbay](https://leadbay.ai/) (le même identifiant que l'application web) et l'un des assistants ci-dessous.
 
@@ -19,7 +22,7 @@ Il vous faut un [compte Leadbay](https://leadbay.ai/) (le même identifiant que 
 
 Ajoutez Leadbay comme **connecteur personnalisé**.
 
-1. **[Ajouter le connecteur Leadbay →](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Leadbay&connectorUrl=https%3A%2F%2Fmcp.leadbay.app%2Ffr%2Fmcp)** — le formulaire s'ouvre avec le nom et l'URL pré-remplis. Laissez les paramètres avancés tels quels, puis cliquez sur **Add**.
+1. **[Ajouter le connecteur Leadbay →](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Leadbay&connectorUrl=https%3A%2F%2Fmcp.leadbay.app%2Fmcp)** — le formulaire s'ouvre avec le nom et l'URL pré-remplis. Laissez les paramètres avancés tels quels, puis cliquez sur **Add**.
 2. Ouvrez le connecteur **Leadbay** dans le répertoire (cherchez « Leadbay » sous **Custom connectors**), cliquez sur **Connect** et connectez-vous.
 
 Les outils Leadbay deviennent disponibles dans vos chats. Vous pouvez les cadrer par projet dans Claude Projects.
@@ -33,7 +36,7 @@ Les outils Leadbay deviennent disponibles dans vos chats. Vous pouvez les cadrer
 Même **connecteur personnalisé** que Claude.ai, même URL.
 
 1. **Settings → Connectors → + → Add custom connector**
-2. **Name :** `Leadbay` · **URL :** `https://mcp.leadbay.app/fr/mcp` → cliquez sur **Add**
+2. **Name :** `Leadbay` · **URL :** `https://mcp.leadbay.app/mcp` → cliquez sur **Add**
 3. Ouvrez le connecteur **Leadbay**, cliquez sur **Connect**, connectez-vous.
 
 Si votre premier message reçoit _« Je ne vois aucun outil Leadbay »_, les outils sont encore en train de se charger — envoyez n'importe quel deuxième message et Claude les détectera. Pas admin de l'organisation ? L'admin ajoute le connecteur d'abord (voir [Configuration admin](admin-setup.md)), ou utilisez la solution de repli par extension ci-dessous.
@@ -55,7 +58,7 @@ Le double-clic n'ouvre pas Claude ? Installez depuis l'application : **Settings 
 Une seule commande enregistre Leadbay pour tous vos projets :
 
 ```bash
-claude mcp add --scope user --transport http leadbay https://mcp.leadbay.app/fr/mcp
+claude mcp add --scope user --transport http leadbay https://mcp.leadbay.app/mcp
 ```
 
 1. Lancez `/mcp` dans Claude Code.
@@ -64,6 +67,20 @@ claude mcp add --scope user --transport http leadbay https://mcp.leadbay.app/fr/
 
 Vous avez lancé `add` dans une session ouverte ? Redémarrez-la une fois pour que le serveur apparaisse dans `/mcp`. Supprimez-le à tout moment avec `claude mcp remove leadbay -s user`.
 
+### Autre option : le plugin Claude Code
+
+Le plugin installe le serveur Leadbay **et** 19 skills Leadbay qui se déclenchent d'eux-mêmes quand vous demandez quelque chose (« donne-moi mes leads du jour », « recherche acme.com ») :
+
+```bash
+/plugin marketplace add leadbay/mcp
+```
+
+```bash
+/plugin install leadbay@leadbay-mcp
+```
+
+Claude Code vous demande ensuite vos paramètres Leadbay.
+
 ---
 
 ## Codex
@@ -71,7 +88,7 @@ Vous avez lancé `add` dans une session ouverte ? Redémarrez-la une fois pour q
 Codex a une commande intégrée pour les serveurs MCP distants :
 
 ```bash
-codex mcp add leadbay --url https://mcp.leadbay.app/fr/mcp
+codex mcp add leadbay --url https://mcp.leadbay.app/mcp
 ```
 
 Codex détecte OAuth automatiquement et ouvre votre navigateur pour le flux **Se connecter avec Leadbay** — connectez-vous et approuvez. Vérifiez avec `codex mcp list` (vous devriez voir `leadbay` avec **Status: enabled**, **Auth: OAuth**). Supprimez-le avec `codex mcp remove leadbay`.
@@ -86,14 +103,54 @@ Ajoutez Leadbay comme connexion de plugin personnalisée (connecteur MCP).
 2. Ouvrez **Plugins** dans ChatGPT.
 3. Cliquez sur **+** pour ajouter une nouvelle connexion.
 4. **Name :** `Leadbay`
-5. **Connection URL :** utilisez l'URL correspondant à votre espace Leadbay :
-   - France / UE : `https://mcp.leadbay.app/fr/mcp`
-   - US : `https://mcp.leadbay.app/mcp`
+5. **Connection URL :** `https://mcp.leadbay.app/chatgpt/mcp` (la même URL pour les comptes France et US)
 6. Cliquez sur **Connect**, puis connectez-vous avec votre compte Leadbay et approuvez.
 
 Dans un chat, activez **Leadbay** depuis le menu **+** / plugins du composeur pour que ChatGPT puisse appeler ses outils.
 
+Dans ChatGPT, les leads du jour s'ouvrent dans le **Lead Triage Board** et un déplacement ouvre le **planificateur d'itinéraire**, directement dans le chat. ChatGPT ne peut pas créer de lien de recharge ni ouvrir votre page de facturation : achetez des crédits ou changez de plan depuis votre compte Leadbay.
+
+Déjà connecté avec `/mcp` ou `/fr/mcp` ? Ça continue de fonctionner. Passez l'URL à `/chatgpt/mcp` et reconnectez-vous une fois pour obtenir les tableaux.
+
 > Les connecteurs MCP personnalisés nécessitent un plan ChatGPT payant (Plus, Pro, Business ou Enterprise). Sur Business/Enterprise, un admin peut devoir autoriser les plugins/connecteurs personnalisés d'abord. Si Leadbay se déconnecte, ouvrez **Plugins**, sélectionnez **Leadbay**, puis reconnectez-vous.
+
+---
+
+## GitHub Copilot (VS Code) et Goose
+
+Ces assistants utilisent `https://mcp.leadbay.app/apps/mcp`. Quand ils peuvent l'afficher, les leads du jour s'ouvrent dans le **Lead Triage Board** et un déplacement ouvre le **planificateur d'itinéraire**, directement dans le chat.
+
+- **GitHub Copilot :** installez Leadbay en un clic depuis le MCP Registry, ou ajoutez un serveur MCP HTTP nommé `leadbay` avec l'URL ci-dessus.
+- **Goose :** ajoutez Leadbay comme extension MCP distante avec l'URL ci-dessus.
+
+La première fois que l'assistant appelle Leadbay, votre navigateur ouvre le flux **Se connecter avec Leadbay** : connectez-vous et approuvez.
+
+---
+
+## Microsoft Copilot Studio
+
+1. Dans Copilot Studio, ouvrez votre agent, puis accédez à **Outils**.
+2. Sélectionnez **Ajouter un outil › Nouvel outil › Model Context Protocol**.
+3. Nommez le serveur `Leadbay`, collez `https://mcp.leadbay.app/apps/mcp` et choisissez **OAuth 2.0** avec **découverte dynamique**.
+4. Créez la connexion, connectez-vous à Leadbay, puis ajoutez l'outil à votre agent.
+
+---
+
+## Cursor
+
+Utilisez l'[installateur universel](#installateur-universel) ci-dessous et choisissez **Cursor**. Pour vous connecter plutôt au serveur hébergé, ajoutez un serveur MCP distant nommé `leadbay` avec l'URL `https://mcp.leadbay.app/apps/mcp`, puis connectez-vous avec Leadbay quand Cursor le demande.
+
+---
+
+## Installateur universel
+
+Pour les assistants installés sur votre ordinateur (Claude Code, Claude Desktop, Cursor, Codex), une seule commande configure tout. Il faut [Node.js 22+](https://nodejs.org), et elle fonctionne sous macOS, Windows et Linux :
+
+```bash
+npx -y -p @leadbay/mcp@latest installer
+```
+
+Elle s'ouvre dans votre navigateur : cliquez sur **Sign in with Leadbay**, puis choisissez les assistants à connecter. Pour retirer Leadbay plus tard, lancez la même commande avec `--uninstall` et choisissez les assistants à déconnecter. Seul Leadbay est retiré ; vos autres réglages restent intacts.
 
 ---
 
@@ -120,6 +177,7 @@ Une réponse réussie est une **liste classée** — chaque lead avec un score d
 | Les outils n'apparaissent pas après la connexion | Ouvrez un nouveau chat et attendez quelques secondes ; envoyez un deuxième message et les outils finissent de se charger. |
 | Les outils apparaissent mais l'assistant ne les appelle pas | Ouvrez les paramètres du connecteur et réglez les groupes d'outils Leadbay sur **Always allow** (Claude) ou activez le plugin Leadbay dans le composeur (ChatGPT). |
 | Option de connecteur/plugin personnalisé absente (Claude.ai / Claude Desktop / ChatGPT) | Les connecteurs/plugins personnalisés nécessitent un plan payant, et votre admin d'organisation peut devoir les activer — voir [Configuration admin](admin-setup.md). Sur **Claude Desktop**, vous pouvez contourner le connecteur avec la [solution de repli par extension `.dxt`](#solution-de-repli-installer-lextension). |
+| ChatGPT ne peut pas recharger votre quota ni ouvrir la facturation | Normal : ces outils ne sont pas disponibles dans ChatGPT. Achetez des crédits ou changez de plan depuis votre compte Leadbay. |
 | Autre problème | Signalez un bug sur [github.com/leadbay/mcp/issues](https://github.com/leadbay/mcp/issues). |
 
 ---

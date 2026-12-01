@@ -26,13 +26,16 @@ Claude pulls the right companies, reasons over them, and replies with a short, q
 
 ## Where it works
 
-Leadbay MCP works with any AI assistant that supports the Model Context Protocol:
+Leadbay MCP works with any AI assistant that supports the Model Context Protocol, including:
 
-- **Claude Desktop**
-- **Claude Cowork**
-- **Claude Code**
+- **Claude** (Claude.ai, Claude Desktop, Claude Cowork, Claude Code)
+- **ChatGPT**, where today's leads open as the **Lead Triage Board** and a trip opens the **route planner**, right in the chat
+- **GitHub Copilot** (VS Code) and **Microsoft Copilot Studio**
+- **Goose**
 - **Cursor**
 - **Codex**
+
+Each assistant has its own server URL, and every URL works for US and French accounts. See [Installation](installation.md).
 
 ---
 

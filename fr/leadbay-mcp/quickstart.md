@@ -1,6 +1,6 @@
 # Démarrage rapide
 
-Reliez Leadbay à Claude et obtenez vos premiers leads qualifiés en environ cinq minutes. Ce guide utilise **Claude** (Claude.ai ou Claude Desktop) — le chemin le plus simple. Vous utilisez un autre assistant ? Voir [Installation](installation.md) pour la configuration pas à pas de Claude Code, ChatGPT et Codex.
+Reliez Leadbay à Claude et obtenez vos premiers leads qualifiés en environ cinq minutes. Ce guide utilise **Claude** (Claude.ai ou Claude Desktop) — le chemin le plus simple. Vous utilisez un autre assistant ? Voir [Installation](installation.md) pour la configuration pas à pas de Claude Code, ChatGPT, Codex, Cursor, GitHub Copilot et Goose.
 
 {% hint style="info" %}
 Il vous faut un [compte Leadbay](https://leadbay.ai/) et Claude (Pro, Max, Team ou Enterprise). C'est tout — aucun jeton d'API à copier ou coller ; vous ajoutez une URL et vous vous connectez avec votre navigateur.
@@ -23,10 +23,14 @@ Ajouter un connecteur personnalisé nécessite un **plan Claude payant**, et dan
 
 ## Étape 1 — Ajouter le connecteur Leadbay
 
-**[Ajouter le connecteur Leadbay →](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Leadbay&connectorUrl=https%3A%2F%2Fmcp.leadbay.app%2Ffr%2Fmcp)**, puis cliquez sur **Add**. Il existe deux URLs de serveur — ce lien utilise celle de la France, `https://mcp.leadbay.app/fr/mcp`. Sur l'instance US, utilisez plutôt `https://mcp.leadbay.app/mcp`.
+**[Ajouter le connecteur Leadbay →](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Leadbay&connectorUrl=https%3A%2F%2Fmcp.leadbay.app%2Fmcp)**, puis cliquez sur **Add**. Le lien utilise `https://mcp.leadbay.app/mcp`, l'unique URL Claude pour toutes les régions : votre connexion indique à Leadbay si votre compte est sur l'instance France ou US.
 
 {% hint style="info" %}
-Vous préférez des captures d'écran pas à pas, ou vous êtes sur un autre assistant (Claude Desktop, Claude Code, ChatGPT, Codex) ? Voir le guide complet d'[Installation](installation.md).
+Vous préférez des captures d'écran pas à pas, ou vous êtes sur un autre assistant (Claude Desktop, Claude Code, ChatGPT, Codex, Cursor, GitHub Copilot, Goose) ? Voir le guide complet d'[Installation](installation.md).
+{% endhint %}
+
+{% hint style="info" %}
+Déjà connecté à Leadbay ? Dans l'application web, la carte **Leadbay MCP est disponible** de la barre latérale a un bouton **Configurer maintenant**. Il ouvre **Installer Leadbay MCP** ([leadbay.app/mcp](https://leadbay.app/mcp)), avec un bouton **Ajouter à** pour Claude, ChatGPT et Copilot.
 {% endhint %}
 
 ---
@@ -37,13 +41,19 @@ Vous préférez des captures d'écran pas à pas, ou vous êtes sur un autre ass
 2. Une page **Se connecter avec Leadbay** s'ouvre dans votre navigateur — connectez-vous (ou confirmez votre session existante) et cliquez sur **Approuver**.
 3. L'onglet se ferme tout seul et Claude est connecté.
 
-C'est toute la connexion — aucun jeton, aucun fichier de config. Claude est désormais relié à **votre** compte Leadbay, avec tous les leads que vous avez déjà. Vous pouvez révoquer l'accès à tout moment depuis **Paramètres → Applications connectées**.
+C'est toute la connexion — aucun jeton, aucun fichier de config. Claude est désormais relié à **votre** compte Leadbay, avec tous les leads que vous avez déjà. Pour révoquer l'accès, supprimez le connecteur Leadbay dans Claude. Vous déconnecter de l'application web Leadbay met aussi fin à vos autres sessions actives, y compris les sessions associées aux tokens d'agent et d'API.
 
 ---
 
 ## Vous débutez ? Faites le tour guidé
 
-Vous ne savez pas quoi demander en premier ? Tapez :
+Vous ne savez pas quoi demander en premier ? Demandez :
+
+> _Qu'est-ce que Leadbay peut faire ?_
+
+Claude ouvre le **tableau de bienvenue** : ce que l'IA de Leadbay a appris de votre activité (signaux d'intention, questions de qualification, votre profil d'acheteur idéal) et ce que vous pouvez demander, chaque action à un clic.
+
+Pour apprendre en pratiquant, tapez plutôt :
 
 > _Fais-moi découvrir Leadbay._
 
@@ -51,7 +61,7 @@ Claude déroule une courte visite guidée sur votre propre compte — quatre ét
 
 | Étape | Ce que ça fait |
 |---|---|
-| **Vérifier mon compte** | Sur quel compte vous êtes, et ce qu'il vous reste de quota IA cette semaine. |
+| **Vérifier mon compte** | Sur quel compte vous êtes, et votre quota IA du jour, de la semaine et du mois (affiché quand votre plan a un quota). |
 | **Voir les leads du jour** | Le batch du jour issu de votre lens — classé, avec une ligne expliquant pourquoi chacun colle. |
 | **Rédiger le premier email** | Écrit un premier email à la meilleure entreprise. Rien n'est envoyé. |
 | **Trouver à qui l'envoyer** | Montre les rôles qui existent chez elle, puis révèle la vraie personne — uniquement si vous confirmez. |
@@ -59,7 +69,7 @@ Claude déroule une courte visite guidée sur votre propre compte — quatre ét
 Chaque étape est une vraie action sur votre vrai compte, pas une démo. Vous pouvez vous arrêter à tout moment avec **J'ai terminé pour l'instant**, ou simplement taper ce que vous vouliez vraiment — la visite s'efface et Claude vous suit.
 
 {% hint style="info" %}
-**Rien n'est dépensé sans votre accord.** Les trois premières étapes sont gratuites, tout comme l'aperçu des rôles que vous _pourriez_ contacter. Révéler un vrai email ou un vrai téléphone coûte un crédit par contact, et la visite vous annonce le coût avant que vous décidiez.
+**Rien n'est dépensé sans votre accord.** Les trois premières étapes sont gratuites, tout comme l'aperçu des rôles que vous _pourriez_ contacter. Révéler le vrai email de la personne utilise un peu du quota de votre plan ; la visite vous le dit et attend votre accord avant de lancer quoi que ce soit.
 {% endhint %}
 
 <!-- CAPTURE (optionnelle) — la première étape de la visite : la carte du compte
@@ -120,7 +130,7 @@ Claude se souvient des leads qu'il a fait remonter, vous pouvez donc continuer �
 [Installation](installation.md)
 {% endcontent-ref %}
 
-Configuration pas à pas pour **Claude.ai**, **Claude Desktop**, **Claude Code**, **ChatGPT** et **Codex**. Les comptes France / UE utilisent `https://mcp.leadbay.app/fr/mcp` ; les comptes US utilisent `https://mcp.leadbay.app/mcp`.
+Configuration pas à pas pour **Claude.ai**, **Claude Desktop**, **Claude Code**, **Codex**, **ChatGPT**, **Cursor**, **GitHub Copilot**, **Goose** et **Microsoft Copilot Studio**. Claude utilise `https://mcp.leadbay.app/mcp`, ChatGPT utilise `https://mcp.leadbay.app/chatgpt/mcp`, et les autres assistants utilisent `https://mcp.leadbay.app/apps/mcp`. Chaque URL fonctionne pour les comptes France comme US.
 
 ---
 

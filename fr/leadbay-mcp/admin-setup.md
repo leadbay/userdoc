@@ -12,7 +12,7 @@ Si vous êtes arrivé ici parce qu'un collègue vous a demandé d'« ajouter le 
 
 En tant que **propriétaire principal ou admin**, ajoutez Leadbay comme connecteur personnalisé d'**organisation**. Une fois ajouté, il apparaît dans le répertoire de chaque membre et ils se connectent individuellement.
 
-1. **[Ajouter le connecteur Leadbay →](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Leadbay&connectorUrl=https%3A%2F%2Fmcp.leadbay.app%2Ffr%2Fmcp)** — le formulaire s'ouvre avec le nom et l'URL pré-remplis. (Il existe deux URLs de serveur : ce lien utilise celle de la France, `https://mcp.leadbay.app/fr/mcp` ; pour un espace de travail US, utilisez plutôt `https://mcp.leadbay.app/mcp`.)
+1. **[Ajouter le connecteur Leadbay →](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Leadbay&connectorUrl=https%3A%2F%2Fmcp.leadbay.app%2Fmcp)** — le formulaire s'ouvre avec le nom et l'URL pré-remplis. (Le lien utilise `https://mcp.leadbay.app/mcp`, l'unique URL Claude pour les espaces France comme US.)
 2. Si Claude propose un choix de portée, choisissez **organisation** pour que chaque membre en bénéficie. Laissez les paramètres avancés tels quels (**Individual sign-in** — chaque membre utilise son propre identifiant Leadbay ; vous ne partagez pas un seul compte), puis cliquez sur **Add**.
 
 C'est fait côté admin — Leadbay apparaît maintenant dans le répertoire de connecteurs de vos membres. (Dans un espace Team/Enterprise, les membres n'ont pas l'option **Add custom connector** eux-mêmes, c'est pourquoi cette étape existe.)
@@ -36,9 +36,8 @@ Contrairement à Claude, les membres ChatGPT ajoutent la connexion eux-mêmes un
 1. Active le mode développeur dans **Settings → Security and Login** en descendant tout en bas, puis en activant **Developer mode**.
 2. Ouvre **Plugins** dans ChatGPT.
 3. Clique sur **+** pour ajouter une nouvelle connexion.
-4. Renseigne **Name** `Leadbay` et la bonne **Connection URL** :
-   `https://mcp.leadbay.app/fr/mcp` pour les espaces France / UE, ou
-   `https://mcp.leadbay.app/mcp` pour les espaces US.
+4. Renseigne **Name** `Leadbay` et la **Connection URL**
+   `https://mcp.leadbay.app/chatgpt/mcp` (la même pour les espaces France et US).
 5. Clique sur **Connect**, se connecte avec son propre compte Leadbay et approuve.
 6. Active **Leadbay** depuis le menu **+** / plugins du composeur, puis demande des leads.
 
