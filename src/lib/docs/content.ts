@@ -64,11 +64,18 @@ const SOURCES = import.meta.glob(
   { query: "?raw", import: "default", eager: true },
 ) as Record<string, string>;
 
-const ASSETS = import.meta.glob("/.gitbook/assets/*", {
-  query: "?url",
-  import: "default",
-  eager: true,
-}) as Record<string, string>;
+// Keyed by NFC file name. "Capture d'écran" files can be committed with the
+// accent composed or decomposed (git on macOS composes it), and the Markdown
+// may spell it the other way. macOS ignores the difference; Linux does not.
+const ASSETS = Object.fromEntries(
+  Object.entries(
+    import.meta.glob("/.gitbook/assets/*", {
+      query: "?url",
+      import: "default",
+      eager: true,
+    }) as Record<string, string>,
+  ).map(([path, url]) => [path.normalize("NFC"), url]),
+);
 
 const source = (file: string): string | undefined => SOURCES[`/${file}`];
 
@@ -198,7 +205,8 @@ function assetUrl(name: string): string | undefined {
     // keep the raw name
   }
   return (
-    ASSETS[`/.gitbook/assets/${decoded}`] ?? ASSETS[`/.gitbook/assets/${name}`]
+    ASSETS[`/.gitbook/assets/${decoded}`.normalize("NFC")] ??
+    ASSETS[`/.gitbook/assets/${name}`.normalize("NFC")]
   );
 }
 
