@@ -26,12 +26,12 @@ trap 'rm -rf "$WORK"' EXIT
 # Copy exactly what is committed here, so local build output never ships.
 mkdir "$WORK/src"
 git -C "$ROOT" archive HEAD | tar -x -C "$WORK/src"
-# Mirror the commit. No ignore rules here: .gitignore lists "Capture d*", yet
-# screenshots with that name are committed and must ship.
 rsync -a --delete --exclude .git "$WORK/src/" "$WORK/site/"
 
 cd "$WORK/site"
-git add -A
+# --force: .gitignore lists "Capture d*", yet 53 screenshots with that name are
+# committed and must ship. The tree is a git archive, so nothing else is ignored.
+git add -A --force
 if git diff --cached --quiet; then
   echo "Ploy already has leadbay/userdoc@$SHA"
 else
