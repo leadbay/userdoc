@@ -15,6 +15,7 @@ At the top of every profile you'll find:
 - **Company name** and logo
 - **Tags**: location, employee size, sector
 - **Short description** (AI-generated from public data) — click **Read more** for the full version
+- **Company phone**, when Leadbay knows it
 
 ---
 
@@ -31,9 +32,11 @@ Each pinned/recommended contact card is condensed — job title sits next to the
 
 ---
 
-## Requalify
+## Qualify & Requalify
 
-Click **Requalify** to pull fresh data from the company's website and re-run the full AI assessment:
+A lead that has not been qualified yet shows a **Qualify** button under its description. Once it is qualified, a **Requalify** button sits next to Like / Dislike. Both count against your "Qualified leads" quota.
+
+Click **Qualify** or **Requalify** to pull fresh data from the company's website and re-run the full AI assessment:
 
 - **Company profile**: activities, products, services, employee count, target market
 - **Key people & organization**: decision-makers and org structure
@@ -45,15 +48,15 @@ Results are cached — you can requalify anytime for an updated assessment based
 
 ## Score, Status & Likes
 
-- **Score** (0–99): how closely this lead matches your liked leads and won deals. The small badge next to it shows the AI **boost** contribution (positive / neutral / negative).
-- **Status**: click to change (NO STATUS, WANTED, WON, LOST)
+- **Score** (0–99): how closely this lead matches your liked leads and won deals. The small badge next to it shows the AI **boost** contribution (positive / neutral / negative). Hover the score to see its breakdown: **ICP score** plus **AI scoring bonus** (from **Ideal Buyer Persona**, **Intent tags** and **Qualification questions**) gives the **Total**.
+- **Status**: click to change (NO STATUS, WANTED, WON, LOST). A **Predicted** chip can appear next to it with the status Leadbay predicts.
 - **Like / Dislike** buttons
 
 ---
 
-## Intent Tags
+## Tags
 
-Short colored tags that summarize why Leadbay flagged this company (e.g. "Fragmented SMB Market", "Hiring sales"). They reflect signals the AI surfaced while qualifying.
+Short colored tags that summarize why Leadbay flagged this company (e.g. "Fragmented SMB Market", "Hiring sales"). Admins define these tags, each with a score, in [Taste profile](ai-assistant.md) under **Tags to match in lead profiles**. Matching tags feed the "Intent tags" part of the AI scoring bonus.
 
 ---
 
@@ -68,31 +71,32 @@ Quick buttons to log your outreach activity:
 | **Could not reach** | No response after attempts |
 | **Not interested** | The lead explicitly declined |
 
-These actions appear in the Activate tab and are tracked in the Manager Dashboard.
+**Pause prospection** puts the lead on hold for 3 months, 6 months or a year; **Resume** ends the pause.
+
+These actions show in the **Last action** column of My leads, in the per-contact **Prospecting** column of the Campaign tab, and are tracked in the Manager Dashboard.
 
 ---
 
 ## AI Summary & Qualification
 
-If the [AI Assistant](ai-assistant.md) is configured:
+If [Taste profile](ai-assistant.md) is configured:
 
-- An **AI summary** appears with context and predictions
-- **Qualification answers** show as indicators: 🟢 positive, 🔘 neutral, 🔴 negative
-- **Predicted next steps** and recommended approach angles
+- An **AI summary** appears in four parts: **Quick summary**, **Worth pursuing?**, **Approach angle** and **Next step**
+- **Qualification questions** show one answer per question, once the lead is qualified: **Yes**, **Likely**, **No information**, **Unlikely** or **No**
 
 These help you prepare before reaching out, without manual research.
 
 ### AI Reasoning
 
-When the AI qualifies a lead, it can display its reasoning process. You can read step-by-step how the model interprets public data, web insights, and your qualification questions to reach its assessment. This transparency helps you understand — and trust — the AI's recommendations.
+When the AI qualifies a lead, each qualification answer comes with the AI's explanation, so you can read how the model used public data and web insights to answer your question. This transparency helps you understand — and trust — the AI's recommendations.
 
-<figure><img src="../.gitbook/assets/screenshot-stream-of-consciousness.png" alt="AI qualification reasoning"><figcaption><p>The AI's reasoning, visible in the lead profile</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/screenshot-stream-of-consciousness.png" alt="AI qualification reasoning"><figcaption><p>Qualification answers with the AI's explanation, in the lead profile</p></figcaption></figure>
 
 ---
 
 ## Accordion Sections
 
-Further down, expandable sections hold everything else:
+Further down, expandable sections hold everything else: **Company**, **Notes**, and **Subsidiaries** and **History** when they have content. If your organization uses CRM custom fields, their values appear just above these sections.
 
 ### Company
 
@@ -105,8 +109,10 @@ Firmographic data:
 
 ### Contacts
 
-- **Enriched/added contacts**: contacts with email, phone, LinkedIn already available
-- **To be enriched contacts**: suggested contacts based on your target persona — click **Enrich** to get their details
+Contacts are not in an accordion: they have two sections of their own, higher up in the profile.
+
+- **My contacts**: contacts with email, phone, LinkedIn already available. Click **Add a contact** to add one yourself
+- **Contacts to enrich**: suggested contacts based on your target persona — click **Enrich** to get their details
 
 See [Contact Enrichment](contact-enrichment.md) for details.
 
@@ -115,7 +121,7 @@ See [Contact Enrichment](contact-enrichment.md) for details.
 A space to capture notes about the lead. You can:
 
 - Type notes directly
-- Upload a file or photo (e.g., business card)
+- Add a note **From an image** or **From a camera** (e.g., a business card): the AI reads the image and writes the note
 - Notes are visible to your team and saved chronologically
 
 ### History

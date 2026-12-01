@@ -12,11 +12,11 @@ Imports are only available to admin users.
 
 ### During Onboarding
 
-The first time you set up Leadbay, you'll be asked to upload a CSV with your past leads. See [Onboarding](onboarding.md) for the step-by-step.
+When you sign up, you can attach a CSV or Excel file with your past leads; it is optional. See [Onboarding](onboarding.md) for the step-by-step.
 
 ### Adding More Data Later
 
-From the side menu, navigate to **Data Sources** and click **Add new data source**. The process is the same as during onboarding:
+From the left menu, open **Data** (admins only). The page has three sections: **Connectors**, **Data sources** and **Custom fields**. In **Data sources**, click **Add new data sources**. Unlike sign-up, this import lets you check the mapping:
 
 1. **Upload your CSV** — any file with company data (name, location, status, etc.)
 2. **Map fields** — Leadbay auto-detects columns. Verify or correct the mapping.
@@ -32,9 +32,9 @@ From the side menu, navigate to **Data Sources** and click **Add new data source
 
 If you want to add personal contact data (phones, emails) for existing leads without changing their status: during import, skip the status column mapping and leave the default status empty. Your contact data will be added to Lead Profiles without affecting statuses.
 
-### Custom Fields (Beta)
+### Custom Fields
 
-You can define custom fields for additional data specific to your business (e.g., product line, contract type). Navigate to Data Sources and click **Add new custom field**, then map it during your next import.
+You can define custom fields for additional data specific to your business (e.g., product line, contract type). In the **Custom fields** section of **Data**, click **Add a field**, give it a **Field name** and pick its **Field type**: Text, Number, Amount, Date, Date and time, or External ID. Then map it during your next import.
 
 ---
 
@@ -63,9 +63,19 @@ Zapier automates data flow between Leadbay and thousands of other apps — inclu
 4. Map Leadbay fields to your CRM columns
 5. Click **Publish**
 
+{% hint style="warning" %}
+The Leadbay trigger fires when leads are exported to the Zapier connector. The **Export** menu of the web app only downloads CSV files, so it does not fire this trigger.
+{% endhint %}
+
 {% hint style="info" %}
 You only need to authorize the Leadbay-Zapier connection once. After that, all your Zaps can use it.
 {% endhint %}
+
+---
+
+## Connectors
+
+The **Connectors** section of **Data** lists your connected Zapier and SFTP apps. For each one, **Edit connector** lets you change its name, its **Status mapping** and its **Owners mapping**, and the delete icon (**Remove this connector**) asks you to confirm with **Disconnect**. **Add new integration** adds a connector.
 
 ---
 

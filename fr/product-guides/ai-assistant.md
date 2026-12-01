@@ -1,35 +1,44 @@
-# AI Assistant
+# Profil caractéristique
 
-L'AI Assistant qualifie automatiquement les leads en répondant à des questions personnalisées sur chaque entreprise. Il vous aide à vous concentrer sur les leads qui correspondent vraiment à votre ICP, sans recherche manuelle.
+Le **Profil caractéristique** définit ce qu'est un bon lead pour votre organisation. L'IA s'en sert pour qualifier les leads en répondant à des questions personnalisées sur chaque entreprise. Il vous aide à vous concentrer sur les leads qui correspondent vraiment à votre ICP, sans recherche manuelle.
 
 ---
 
 ## Fonctionnement
 
-1. Vous définissez votre profil d'organisation et vos questions de qualification
-2. L'IA analyse chaque lead à partir de données publiques, de web insights et de votre description ICP
-3. Les réponses apparaissent directement dans les fiches leads sous forme d'indicateurs colorés (🟢🔘🔴)
+1. Un admin définit le contexte de votre entreprise, le profil de l'acheteur idéal, les questions de qualification et les mots-clés
+2. Quand vous qualifiez un lead, l'IA l'analyse à partir de données publiques, de web insights et de votre description ICP
+3. Les réponses apparaissent directement dans les fiches leads : Oui, Probablement, Aucune information, Peu probable ou Non
 4. Les réponses influencent le score, faisant remonter les leads les mieux qualifiés
 
 ---
 
 ## Configuration
 
-Ouvrez **AI Assistant** depuis le menu latéral (icône hamburger, en haut à gauche).
+Ouvrez **Profil caractéristique** depuis le menu de gauche. Seuls les admins le voient.
 
-<figure><img src="../../.gitbook/assets/screenshot-ai-assistant.png" alt=""><figcaption><p>Configuration de l'AI Assistant</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/screenshot-ai-assistant.png" alt=""><figcaption><p>Configuration du Profil caractéristique</p></figcaption></figure>
 
-### Profil de l'assistant
+### Contexte de l'entreprise
 
 Renseignez ces champs pour calibrer l'IA :
 
 | Champ | Que renseigner |
 |-------|----------------|
-| **Nom de l'organisation** | Le nom de votre entreprise |
-| **Site web** | L'URL de votre site |
+| **Nom de l'entreprise** | Le nom de votre entreprise |
+| **Site internet** | L'URL de votre site |
 | **Proposition de valeur** | Ce que vous vendez et à qui — soyez précis |
+| **Prompt** | Le type d'entreprises que vous recherchez (le même prompt que **Affiner les résultats**, ci-dessous) |
 
 Plus votre proposition de valeur est claire, mieux l'IA comprend ce qui rend un lead pertinent.
+
+### Profil de l'acheteur idéal
+
+Comment l'IA comprend ce qui fait un bon et un mauvais lead : un **Résumé**, une liste de **Caractéristiques clés** et une liste d'**Anti-patterns**.
+
+### Mots-clés à associer aux profils de leads
+
+Les mots-clés que l'IA recherche dans chaque lead, chacun avec un **Score**. Les mots-clés trouvés apparaissent dans la fiche lead et s'ajoutent à son score. Dans l'application, cette section s'intitule **Mots-clés à associés aux profils de leads**.
 
 ### Questions de qualification
 
@@ -43,19 +52,19 @@ Ajoutez jusqu'à **5 questions** importantes pour votre processus de qualificati
 - « Son chiffre d'affaires est-il en croissance ? »
 - « A-t-elle une présence internationale ? »
 
-L'IA tentera de répondre à chaque question pour chaque lead de votre pipeline. Les réponses s'affichent comme :
+L'IA répond à chaque question quand un lead est qualifié, avec **Qualifier** dans la fiche lead ou en masse depuis la barre de sélection. Chaque qualification décompte de votre quota « Leads qualifiés ». Les réponses s'affichent comme :
 
-- 🟢 **Oui / Signal positif**
-- 🔘 **Inconnu / Incertain**
-- 🔴 **Non / Signal négatif**
+- **Oui** ou **Probablement** : signal positif
+- **Aucune information** : inconnu / incertain
+- **Peu probable** ou **Non** : signal négatif
 
-### Mode Agent
+### Résumé IA
 
-Activez le **mode Agent** pour que l'IA suggère proactivement des prochaines étapes et des angles d'approche pour chaque lead. Lorsqu'il est activé, les fiches leads incluent des recommandations générées par l'IA sur la meilleure manière d'engager la conversation.
+Aucun réglage à activer : quand Leadbay dispose d'un résumé IA pour un lead, sa fiche l'affiche, avec **Résumé**, **Cela vaut-il la peine de poursuivre ?**, **Angle d'approche** et **Prochaine étape**, pour suggérer la meilleure manière d'engager la conversation.
 
 ### Affiner les résultats
 
-En plus des questions de qualification, vous pouvez décrire votre lead idéal en texte libre grâce au bouton **Refine results**. Cela fonctionne comme une consigne de recherche : expliquez à l'IA le type d'entreprises que vous recherchez, et elle ajustera ses recommandations en conséquence.
+En plus des questions de qualification, les admins peuvent décrire votre lead idéal en texte libre grâce au bouton **Affiner les résultats** de Découvrir (ou au champ **Prompt** ci-dessus). Cela fonctionne comme une consigne de recherche : expliquez à l'IA le type d'entreprises que vous recherchez, et elle ajustera ses recommandations en conséquence.
 
 La consigne textuelle complète vos filtres et questions : les filtres définissent des limites strictes, les questions qualifient chaque lead individuellement, et la consigne textuelle oriente la direction globale des recommandations.
 

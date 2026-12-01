@@ -5,10 +5,10 @@
 ## Guides Produit
 
 * [Premiers pas](product-guides/onboarding.md)
-* [Discover, Monitor & Activate](product-guides/discover-monitor-activate.md)
+* [Découvrir, Mes leads & Campagne](product-guides/discover-monitor-activate.md)
 * [Profil d'un lead](product-guides/lead-profile.md)
 * [Lenses](product-guides/lenses.md)
-* [AI Assistant](product-guides/ai-assistant.md)
+* [Profil caractéristique](product-guides/ai-assistant.md)
 * [Enrichissement de contacts](product-guides/contact-enrichment.md)
 * [Export](product-guides/export.md)
 * [Sources de données](product-guides/data-sources.md)

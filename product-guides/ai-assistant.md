@@ -1,35 +1,44 @@
-# AI Assistant
+# Taste profile
 
-The AI Assistant automatically qualifies leads by answering custom questions about each company. It helps you focus on leads that truly match your ICP without manual research.
+**Taste profile** defines what a good lead is for your organization. The AI uses it to qualify leads by answering custom questions about each company. It helps you focus on leads that truly match your ICP without manual research.
 
 ---
 
 ## How It Works
 
-1. You define your organization profile and qualification questions
-2. The AI analyzes each lead using public data, web insights, and your ICP description
-3. Answers appear directly in lead profiles as color-coded indicators (🟢🔘🔴)
+1. An admin defines your company context, ideal buyer profile, qualification questions and tags
+2. When you qualify a lead, the AI analyzes it using public data, web insights, and your ICP description
+3. Answers appear directly in lead profiles: Yes, Likely, No information, Unlikely or No
 4. Answers factor into the lead score, pushing better-qualified leads higher
 
 ---
 
 ## Configuration
 
-Open **AI Assistant** from the side menu (hamburger icon, top-right).
+Open **Taste profile** from the left menu. Only admins see it.
 
-<figure><img src="../.gitbook/assets/screenshot-ai-assistant.png" alt=""><figcaption><p>AI Assistant configuration</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/screenshot-ai-assistant.png" alt=""><figcaption><p>Taste profile configuration</p></figcaption></figure>
 
-### Assistant Profile
+### Company Context
 
 Fill in these fields to calibrate the AI:
 
 | Field | What to enter |
 |-------|---------------|
-| **Organization name** | Your company name |
+| **Company name** | Your company name |
 | **Website** | Your company website URL |
 | **Value proposition** | What you sell and to whom — be specific |
+| **Prompt** | The kind of companies you are looking for (the same prompt as **Refine results**, below) |
 
 The clearer your value proposition, the better the AI understands what makes a lead relevant.
+
+### Ideal Buyer Profile
+
+How the AI understands what makes a good and a bad lead: a **Summary**, a list of **Key characteristics** and a list of **Anti-patterns**.
+
+### Tags to Match in Lead Profiles
+
+Tags the AI looks for in each lead, each with a **Score**. Matching tags show in the lead profile and add to its score.
 
 ### Qualification Questions
 
@@ -43,19 +52,19 @@ Add up to **5 questions** that matter for your qualification process.
 - "Is their revenue growing?"
 - "Do they have an international presence?"
 
-The AI will attempt to answer each question for every lead in your pipeline. Answers show as:
+The AI answers each question when a lead is qualified, with **Qualify** in the lead profile or in bulk from the selection bar. Each qualification counts against your "Qualified leads" quota. Answers show as:
 
-- 🟢 **Yes / Positive signal**
-- 🔘 **Unknown / Unclear**
-- 🔴 **No / Negative signal**
+- **Yes** or **Likely**: positive signal
+- **No information**: unknown / unclear
+- **Unlikely** or **No**: negative signal
 
-### Agent Mode
+### AI Summary
 
-Toggle **Agent mode** on to have the AI proactively suggest next steps and approach angles for each lead. When enabled, lead profiles include AI-generated recommendations for how to engage.
+There is no toggle to turn on: when Leadbay has an AI summary for a lead, its profile shows it, with **Quick summary**, **Worth pursuing?**, **Approach angle** and **Next step**, to suggest how to engage.
 
 ### Refine Results
 
-In addition to qualification questions, you can describe your ideal lead in free text using the **Refine results** prompt. This works like a search instruction — tell the AI what kind of companies you are looking for, and it will adjust its recommendations accordingly.
+In addition to qualification questions, admins can describe your ideal lead in free text using the **Refine results** button on Discover (or the **Prompt** field above). This works like a search instruction — tell the AI what kind of companies you are looking for, and it will adjust its recommendations accordingly.
 
 The text prompt complements your filters and questions: filters set hard boundaries, questions qualify individual leads, and the text prompt guides the overall direction of recommendations.
 
