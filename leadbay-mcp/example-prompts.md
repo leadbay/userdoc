@@ -3,16 +3,22 @@
 Leadbay MCP works best when you talk to Claude the way you'd talk to a colleague — describe the outcome, not the tool. Below is a library of prompts that work out of the box, grouped by what you're trying to do. Copy, tweak, and make them yours.
 
 {% hint style="success" %}
-**Better in Claude chat.** The rich outputs below — ranked lead tables, interactive trip maps, and ready-to-send draft cards — render natively there. Other MCP clients work too, but fall back to plain text where they don't support these views.
+**Better in Claude chat.** The rich outputs below — ranked lead tables, interactive trip maps, and ready-to-send draft cards — render natively there. On ChatGPT and on assistants that can display MCP Apps (GitHub Copilot in VS Code, Goose…), Leadbay shows its own boards instead: today's leads open as the **Lead Triage Board**, a trip opens the **route planner**, and a new user gets the **welcome board**. Other MCP clients work too, but fall back to plain text.
 {% endhint %}
 
 ---
 
 ## First time here
 
+> *What can Leadbay do?*
+
+> *I'm new here.*
+
+Claude opens the **welcome board**: what Leadbay's AI learned about your business (intent signals, qualification questions, your ideal buyer profile) and the things you can ask, each one a click away. A plain "hi" as your very first message opens it too.
+
 > *Walk me through Leadbay.*
 
-> *I'm new — how do I use this?*
+> *How do I use this?*
 
 > *Give me a tour.*
 
@@ -35,6 +41,16 @@ Want the explanation without the clicking? Ask *"give me an overview of my prosp
 Claude pulls your fresh batch, ranks it, and offers a short shortlist. It won't take any action until you ask:
 
 <figure><img src="../.gitbook/assets/mcp-pull-leads-shortlist.png" alt="A ranked table of prospects — fit, why-it-qualifies, and contact — followed by Claude's pick of the two worth opening first"><figcaption><p>"Pull my best new prospects and tell me which two are worth opening first." Claude returns a ranked table — fit, why each qualifies, and the best contact — then calls the top two with a reason for each.</figcaption></figure>
+
+---
+
+## Find new companies
+
+> *Get me 10 gyms around Dallas that would buy our flooring.*
+
+> *Give me the top 50 accounts to activate.*
+
+Describe who you want and Leadbay searches for net-new companies that fit, scored for fit and, if you agree, qualified with a contact. "Top accounts to activate" builds a ranked plan of the accounts worth going after, each with its reason, a pitch and a checklist.
 
 ---
 
@@ -74,13 +90,15 @@ Claude returns a research card with the company's score, why it fits, and the be
 
 > *I'm visiting Jacksonville in 3 days — plan my visits.*
 
-> *I'm flying to Berlin Thursday — who should I meet while I'm there?*
+> *I'm flying to Chicago Thursday — who should I meet while I'm there?*
 
 > *Show my follow-ups around Lyon on a map.*
 
 > *Give me 3 existing customers, 3 qualified leads, and 3 new prospects near Limoges, on one map.*
 
-These render on a map where your client supports it, with the best contact and a one-line reason per stop. Here's the NYC tour above, planned and mapped in a single reply:
+> *Plan my route for Thursday.*
+
+These render on a map where your client supports it, with the best contact and a one-line reason per stop. Each Leadbay workspace covers one country, the US or France, so ask for places in yours. Here's the NYC tour above, planned and mapped in a single reply:
 
 <figure><img src="../.gitbook/assets/mcp-tour-plan-nyc.png" alt="Claude planning a two-day NYC prospecting tour — an interactive map with a Day 1/Day 2 route and a stop-by-stop itinerary card"><figcaption><p>"I'm going to NYC in 2 days — plan a prospecting tour." Claude picks the best-scoring accounts, lays out a two-day Brooklyn-to-Harlem route on an interactive map, and groups it into a <strong>NYC Tour</strong> campaign — qualified accounts plus high-scoring new discoveries, each with timing and contact.</figcaption></figure>
 
@@ -97,6 +115,14 @@ These render on a map where your client supports it, with the best contact and a
 > *I just emailed Jane at Acme. Log it as outreach.*
 
 > *I called Acme this morning and left a voicemail — record that.*
+
+> *We won Acme. Mark it as won.*
+
+> *Who do I call today?*
+
+> *Sync my outreach.*
+
+"Who do I call today?" starts a calling session over your follow-ups, a lens or a campaign, and records each outcome as you tell it. "Sync my outreach" reads your mailbox and calendar (when your assistant is connected to them) and logs every email and meeting with a Leadbay lead.
 
 Drafting is read-only. Logging writes the activity to your account. A draft comes back as a few ready-to-send variants, each taking a different angle:
 
@@ -168,6 +194,8 @@ Campaigns persist a hand-picked cohort of leads your team can work through toget
 
 > *Send feedback to the team: lead scores feel off this week.*
 
+Topping up isn't available in ChatGPT: there, buy credits or change your plan in your Leadbay account.
+
 ---
 
 ## Chaining it together
@@ -176,7 +204,7 @@ You can ask for a whole sequence in one message, or build it up turn by turn:
 
 > *Pull today's leads, research the top one, and draft me an email to them.*
 
-> *Show me my follow-ups near Madrid, put them on a map, and prep outreach for the closest three.*
+> *Show me my follow-ups near Marseille, put them on a map, and prep outreach for the closest three.*
 
 Claude carries context across the conversation — once it's surfaced a lead, you can keep referring to "the top one" or "that company" without repeating yourself. Here's that first prompt running end to end:
 

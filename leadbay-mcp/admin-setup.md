@@ -16,7 +16,7 @@ to hand out, and each member still signs in with **their own** Leadbay account.
 
 As a **primary owner or admin**, add Leadbay as an **organization** custom connector. Once added, it appears in every member's directory and they connect individually.
 
-1. **[Add the Leadbay connector →](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Leadbay&connectorUrl=https%3A%2F%2Fmcp.leadbay.app%2Fmcp)** — the form opens with the name and URL prefilled. (There are two server URLs: this link uses the US one, `https://mcp.leadbay.app/mcp`; for a France / EU workspace, use `https://mcp.leadbay.app/fr/mcp` instead.)
+1. **[Add the Leadbay connector →](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Leadbay&connectorUrl=https%3A%2F%2Fmcp.leadbay.app%2Fmcp)** — the form opens with the name and URL prefilled. (The link uses `https://mcp.leadbay.app/mcp`, the one Claude URL for US and French workspaces alike.)
 2. If Claude offers a scope choice, pick **organization** so every member gets it. Leave Advanced settings as they are (**Individual sign-in** — each member uses their own Leadbay login; you're not sharing one account), then click **Add**.
 
 That's the admin part done — Leadbay now shows up in your members' connector directory. (In a Team/Enterprise workspace members don't have the **Add custom connector** option themselves, which is why this step exists.)
@@ -45,9 +45,8 @@ plugins/connectors. Send them the **ChatGPT** section of the
 1. Enables developer mode in **Settings → Security and Login** by scrolling to the bottom and turning on **Developer mode**.
 2. Opens **Plugins** in ChatGPT.
 3. Clicks **+** to add a new connection.
-4. Enters **Name** `Leadbay` and the correct **Connection URL**:
-   `https://mcp.leadbay.app/mcp` for US workspaces, or
-   `https://mcp.leadbay.app/fr/mcp` for France / EU workspaces.
+4. Enters **Name** `Leadbay` and the **Connection URL**
+   `https://mcp.leadbay.app/chatgpt/mcp` (the same for US and French workspaces).
 5. Clicks **Connect**, signs in with their own Leadbay account, and approves.
 6. Enables **Leadbay** from the composer **+** / plugin menu, then asks for leads.
 
