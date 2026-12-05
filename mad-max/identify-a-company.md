@@ -4,8 +4,6 @@ description: Name a company by its name, website, SIREN or LinkedIn page; Leadba
 
 # Identify a company and see what it does
 
-Name a company and Leadbay finds the right one, then gives what it holds on it, each fact dated and sourced.
-
 ## Name the company
 
 By its name, its website, its SIREN number or its LinkedIn page. When several companies share a name, Leadbay lists them and guesses none: add a city to pick the right one.

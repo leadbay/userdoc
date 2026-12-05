@@ -4,8 +4,6 @@ description: Décrivez les entreprises que vous cherchez ; Leadbay les trouve et
 
 # Trouver les entreprises qui correspondent à vos critères
 
-Dites ce que font les entreprises, où elles sont, leur taille et ce qu'elles doivent être ou avoir. Leadbay les trouve et vérifie chaque critère sur chaque entreprise.
-
 ## Décrivez ce que vous cherchez
 
 Écrivez-le comme vous le diriez :

@@ -4,8 +4,6 @@ description: Describe the companies you want; Leadbay finds them and checks each
 
 # Find the companies that match your criteria
 
-Say what the companies do, where they are, their size and what else they must be or have. Leadbay finds them and checks every criterion on every company.
-
 ## Describe what you're looking for
 
 Write it as you would say it:
