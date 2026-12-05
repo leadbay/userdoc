@@ -1,33 +1,36 @@
-# Bienvenue sur Leadbay
+---
+description: Leadbay trouve les entreprises et les personnes qui correspondent à vos critères, et qualifie chacune avec une source datée.
+---
 
-## Présentation
+# Bien démarrer avec Leadbay
 
-Leadbay prédit qui va acheter ce que vous vendez. Notre force : identifier des opportunités inexploitées dans des marchés PME fragmentés où les données sont rares.
+Leadbay trouve les entreprises et les personnes qui correspondent à vos critères. Chaque entreprise qu'il vous donne est vérifiée critère par critère : oui, non ou inconnu, avec le fait, sa source et sa date.
 
-La plupart des équipes n'ont ni armées de croissance, ni SDR, ni data scientists.\
-C'est pourquoi nous avons entraîné une IA spécialisée pour reproduire l'intuition des meilleurs commerciaux.
+## Posez votre première question
 
-Nous automatisons la découverte et la qualification de leads B2B.\
-L'IA apprend à partir des données de marché, de vos systèmes internes (CRM, ERP, fichiers CSV) et du ressenti terrain de ceux qui vendent au quotidien.\
-Elle détecte l'invisible.\
-Prédit qui est prêt à acheter — même avec une présence en ligne quasi inexistante.\
-Répond à des questions introuvables sur le web :\
-_Recrutent-ils de manière saisonnière ? Ont-ils un CRM ? Sont-ils en croissance ?_
+Tapez-la sur [leadbay.ai/fr](https://leadbay.ai/fr), comme vous la diriez :
 
-## Liens rapides
+> Couvreurs en Gironde de 5 à 50 salariés, et l'e-mail du gérant.
 
-{% content-ref url="product-guides/onboarding.md" %}
-[onboarding.md](product-guides/onboarding.md)
-{% endcontent-ref %}
+Pour demander depuis Claude, ChatGPT, Cursor ou VS Code, [ajoutez d'abord Leadbay à votre app d'IA](mad-max/ajouter-leadbay.md). Dans Claude, c'est un lien et une connexion. L'adresse, pour toute app : `https://mcp.madmax.leadbay.app/mcp`.
 
-{% content-ref url="product-guides/discover-monitor-activate.md" %}
-[discover-monitor-activate.md](product-guides/discover-monitor-activate.md)
-{% endcontent-ref %}
+## Ce que vous pouvez demander
 
-{% content-ref url="product-guides/ai-assistant.md" %}
-[ai-assistant.md](product-guides/ai-assistant.md)
-{% endcontent-ref %}
+* [Qualifier chaque entreprise sur vos critères](mad-max/qualifier-des-entreprises.md)
+* [Trouver les entreprises qui correspondent à vos critères](mad-max/trouver-des-entreprises.md)
+* [Identifier une entreprise et voir ce qu'elle fait](mad-max/identifier-une-entreprise.md)
+* [Trouver qui y travaille et comment les joindre](mad-max/trouver-des-personnes.md)
+* [Voir ce qui a changé dans vos entreprises](mad-max/ce-qui-a-change.md)
+* [Télécharger votre liste en Excel](mad-max/telecharger-en-excel.md)
 
-{% content-ref url="leadbay-mcp/what-is-leadbay-mcp.md" %}
-[what-is-leadbay-mcp.md](leadbay-mcp/what-is-leadbay-mcp.md)
-{% endcontent-ref %}
+## Voir les prix
+
+Offres et crédits : [leadbay.ai/fr/plans](https://leadbay.ai/fr/plans).
+
+## Utiliser Leadbay V1
+
+Vous travaillez déjà dans l'application Leadbay V1 ? Ses guides sont sous [Leadbay V1](v1/bienvenue.md).
+
+## Nous écrire
+
+[support@leadbay.ai](mailto:support@leadbay.ai) ou [WhatsApp](https://wa.me/33679814876).
