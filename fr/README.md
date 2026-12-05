@@ -4,7 +4,7 @@ description: Leadbay trouve les entreprises et les personnes qui correspondent �
 
 # Bien démarrer avec Leadbay
 
-Leadbay trouve les entreprises et les personnes qui correspondent à vos critères. Chaque entreprise qu'il vous donne est vérifiée critère par critère : oui, non ou inconnu, avec le fait, sa source et sa date.
+Chaque entreprise que Leadbay vous donne est vérifiée critère par critère : oui, non ou inconnu, avec le fait, sa source et sa date.
 
 ## Posez votre première question
 

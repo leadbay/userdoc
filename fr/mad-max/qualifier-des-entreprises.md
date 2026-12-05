@@ -4,7 +4,7 @@ description: Chaque réponse de Leadbay est qualifiée. Chaque entreprise reçoi
 
 # Qualifier chaque entreprise sur vos critères
 
-Chaque réponse de Leadbay est qualifiée : chaque entreprise est vérifiée sur vos critères, un par un, à partir de faits publics datés. C'est la même chose pour une recherche, pour une entreprise et pour votre propre liste.
+Chaque critère est vérifié à partir de faits publics datés. C'est la même chose pour une recherche, pour une entreprise et pour votre propre liste.
 
 ## Lisez chaque verdict
 

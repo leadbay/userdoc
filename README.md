@@ -4,7 +4,7 @@ description: Leadbay finds the companies and people that fit your criteria, and 
 
 # Get started with Leadbay
 
-Leadbay finds the companies and the people that fit your criteria. Every company it gives you is checked against each criterion: yes, no or unknown, with the fact, its source and its date.
+Every company Leadbay gives you is checked against each criterion: yes, no or unknown, with the fact, its source and its date.
 
 ## Ask your first question
 

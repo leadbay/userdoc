@@ -4,7 +4,7 @@ description: Every answer from Leadbay is qualified. Each company gets yes, no o
 
 # Qualify every company against your criteria
 
-Every answer from Leadbay is qualified: each company is checked against your criteria, one by one, from dated public facts. It works the same on a search, on one company and on your own list.
+Each criterion is checked from dated public facts. It works the same on a search, on one company and on your own list.
 
 ## Read each verdict
 

@@ -4,8 +4,6 @@ description: Nommez une entreprise par son nom, son site, son SIREN ou sa page L
 
 # Identifier une entreprise et voir ce qu'elle fait
 
-Nommez une entreprise : Leadbay trouve la bonne, puis donne ce qu'il sait d'elle, chaque fait daté et sourcé.
-
 ## Nommez l'entreprise
 
 Par son nom, son site, son numéro SIREN ou sa page LinkedIn. Quand plusieurs entreprises portent le même nom, Leadbay les liste et n'en devine aucune : ajoutez une ville pour choisir la bonne.
