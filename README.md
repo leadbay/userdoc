@@ -1,33 +1,36 @@
-# Welcome to Leadbay
+---
+description: Leadbay finds the companies and people that fit your criteria, and qualifies each one with a dated source.
+---
 
-## Overview
+# Get started with Leadbay
 
-Leadbay predicts who will buy what you sell. We excel where others fail: finding untapped opportunities in fragmented SMB markets where data is scarce.
+Leadbay finds the companies and the people that fit your criteria. Every company it gives you is checked against each criterion: yes, no or unknown, with the fact, its source and its date.
 
-Most teams don't have growth armies, SDRs, or data scientists.\
-That's why we trained a domain-specific AI to mimic the intuition of top reps.
+## Ask your first question
 
-We automate B2B lead discovery and qualification.\
-It learns from market data, your internal systems (CRM, ERP, CSVs), and the gut feeling of those who sell every day.\
-It spots the invisible.\
-Predicts who's ready to buy — even with almost no online presence.\
-Answers questions you can't find online:\
-_Do they hire seasonally? Do they have a CRM? Are they expanding?_
+Type it at [leadbay.ai](https://leadbay.ai), as you would say it:
 
-## Quick links
+> Roofing contractors in California with 5–50 employees, and the owner's email.
 
-{% content-ref url="product-guides/onboarding.md" %}
-[onboarding.md](product-guides/onboarding.md)
-{% endcontent-ref %}
+To ask from Claude, ChatGPT, Cursor or VS Code, [add Leadbay to your AI app](mad-max/add-leadbay.md) first. In Claude, it's one link and a sign-in. The address, for any app: `https://mcp.madmax.leadbay.app/mcp`.
 
-{% content-ref url="product-guides/discover-monitor-activate.md" %}
-[discover-monitor-activate.md](product-guides/discover-monitor-activate.md)
-{% endcontent-ref %}
+## What you can ask
 
-{% content-ref url="product-guides/ai-assistant.md" %}
-[ai-assistant.md](product-guides/ai-assistant.md)
-{% endcontent-ref %}
+* [Qualify every company against your criteria](mad-max/qualify-companies.md)
+* [Find the companies that match your criteria](mad-max/find-companies.md)
+* [Identify a company and see what it does](mad-max/identify-a-company.md)
+* [Find the people there and how to reach them](mad-max/find-people.md)
+* [See what changed at your companies](mad-max/what-changed.md)
+* [Download your list in Excel](mad-max/download-excel.md)
 
-{% content-ref url="leadbay-mcp/what-is-leadbay-mcp.md" %}
-[what-is-leadbay-mcp.md](leadbay-mcp/what-is-leadbay-mcp.md)
-{% endcontent-ref %}
+## See prices
+
+Plans and credits: [leadbay.ai/pricing](https://leadbay.ai/pricing).
+
+## Use Leadbay V1
+
+Already working in the Leadbay V1 app? Its guides are under [Leadbay V1](v1/welcome.md).
+
+## Talk to us
+
+[support@leadbay.ai](mailto:support@leadbay.ai) or [WhatsApp](https://wa.me/33679814876).

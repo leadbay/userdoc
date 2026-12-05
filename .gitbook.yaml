@@ -1,5 +1,30 @@
 root: ./
 
 redirects:
+  # Addresses from before Leadbay V1 moved under its own section (December 2026).
   product-guides/leadbay-mcp: leadbay-mcp/what-is-leadbay-mcp.md
-  fr/product-guides/leadbay-mcp: fr/leadbay-mcp/what-is-leadbay-mcp.md
+  product-guides/onboarding: product-guides/onboarding.md
+  product-guides/discover-monitor-activate: product-guides/discover-monitor-activate.md
+  product-guides/lead-profile: product-guides/lead-profile.md
+  product-guides/lenses: product-guides/lenses.md
+  product-guides/ai-assistant: product-guides/ai-assistant.md
+  product-guides/contact-enrichment: product-guides/contact-enrichment.md
+  product-guides/export: product-guides/export.md
+  product-guides/data-sources: product-guides/data-sources.md
+  product-guides/sftp-connector: product-guides/sftp-connector.md
+  product-guides/team-management: product-guides/team-management.md
+  product-guides/manager-dashboard: product-guides/manager-dashboard.md
+  product-guides/install-mobile-app: product-guides/install-mobile-app.md
+  leadbay-mcp/what-is-leadbay-mcp: leadbay-mcp/what-is-leadbay-mcp.md
+  leadbay-mcp/quickstart: leadbay-mcp/quickstart.md
+  leadbay-mcp/installation: leadbay-mcp/installation.md
+  leadbay-mcp/admin-setup: leadbay-mcp/admin-setup.md
+  leadbay-mcp/tools-reference: leadbay-mcp/tools-reference.md
+  leadbay-mcp/example-prompts: leadbay-mcp/example-prompts.md
+  best-practices/leadbay-for-sales-reps: overview/best-practice-guides/leadbay-for-sales-reps.md
+  best-practices/leadbay-for-managers: overview/best-practice-guides/leadbay-for-managers.md
+  q-and-a/how-are-scores-calculated: q-and-a/how-are-scores-calculated.md
+  q-and-a/leads-dissapear-from-wishlist-after-i-export-them: q-and-a/leads-dissapear-from-wishlist-after-i-export-them.md
+  q-and-a/manager-dashboard-chart-and-list-numbers-dont-match: q-and-a/manager-dashboard-chart-and-list-numbers-dont-match.md
+  news/changelog: news/changelog.md
+  contact-us/support: contact-us/support.md
